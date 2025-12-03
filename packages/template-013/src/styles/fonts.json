@@ -1,0 +1,13 @@
+{
+  "fonts": [
+    {
+      "name": "Hedvig Letters Serif",
+      "weights": ["regular"]
+    },
+    {
+      "name": "Inter",
+      "weights": ["Medium"]
+    }
+  ]
+}
+

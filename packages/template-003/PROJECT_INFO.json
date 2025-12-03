@@ -1,0 +1,458 @@
+{
+  "projectId": "e9e717da58b8529f",
+  "projectName": "Crest (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "wB2tJhBMg",
+      "path": "/blog",
+      "name": "Blog"
+    },
+    {
+      "nodeId": "bVSf8X4Zg",
+      "path": "/changelog",
+      "name": "Changelog"
+    },
+    {
+      "nodeId": "Z2sSGjPf7",
+      "path": "/contact",
+      "name": "Contact"
+    },
+    {
+      "nodeId": "U7DSAKOJU",
+      "path": "/waitlist",
+      "name": "Waitlist"
+    },
+    {
+      "nodeId": "Qc8hO7wz5",
+      "path": "/404",
+      "name": "404"
+    },
+    {
+      "nodeId": "VgkABfYT9",
+      "path": "/download",
+      "name": "Download"
+    },
+    {
+      "nodeId": "H_JJGui2h",
+      "path": "/pricing",
+      "name": "Pricing"
+    },
+    {
+      "nodeId": "npLCoxtnp",
+      "path": "/blog/:slug",
+      "name": "Blog Detail"
+    },
+    {
+      "nodeId": "pZ1PXcxeh",
+      "path": "/changelog/:slug",
+      "name": "Changelog Detail"
+    },
+    {
+      "nodeId": "dJ2Dh9wMu",
+      "path": "/blog/author/:slug",
+      "name": "Blog Author"
+    },
+    {
+      "nodeId": "wNyk5UC94",
+      "path": "/blog/categories/:slug",
+      "name": "Blog Categories"
+    },
+    {
+      "nodeId": "RLpx6cNlW",
+      "path": "/legal/:slug",
+      "name": "Legal"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "sC5_JQRMg",
+      "name": "Logo Ticker"
+    },
+    {
+      "nodeId": "RnEFYFrtP",
+      "name": "Benefits Tabs"
+    },
+    {
+      "nodeId": "KnaTCGAAD",
+      "name": "Pricing Table Tabs"
+    },
+    {
+      "nodeId": "s6mrsnEsU",
+      "name": "FAQ Item"
+    },
+    {
+      "nodeId": "MBj1bJ3_8",
+      "name": "FAQs"
+    },
+    {
+      "nodeId": "t4yv8F7dT",
+      "name": "Testimonial Carousel"
+    },
+    {
+      "nodeId": "MM2P0aidc",
+      "name": "Testimonial Card"
+    },
+    {
+      "nodeId": "ImDUg3STT",
+      "name": "Video Testimonial Card"
+    },
+    {
+      "nodeId": "bHGXx9T2h",
+      "name": "Blog Card"
+    },
+    {
+      "nodeId": "hb8exuvUp",
+      "name": "Blog Card 2"
+    },
+    {
+      "nodeId": "BMJJ6m6aQ",
+      "name": "Form Submit Button"
+    },
+    {
+      "nodeId": "Ogec7YaGH",
+      "name": "Ticker Testimonials"
+    },
+    {
+      "nodeId": "Xs5iAQyM3",
+      "name": "Social Icon"
+    },
+    {
+      "nodeId": "I76rDw7tb",
+      "name": "Nav Bar"
+    },
+    {
+      "nodeId": "YMg0059aM",
+      "name": "Dropdown Menu Link"
+    },
+    {
+      "nodeId": "bZkS6b4zJ",
+      "name": "Dropdown Menu Item List"
+    },
+    {
+      "nodeId": "p2fTSGAp5",
+      "name": "Main Button"
+    },
+    {
+      "nodeId": "kFtpCtaUf",
+      "name": "Secondary Button"
+    },
+    {
+      "nodeId": "sA_3FpzgQ",
+      "name": "Waitlist Submit Button"
+    },
+    {
+      "nodeId": "Xx2j1iIFk",
+      "name": "Text Badge"
+    },
+    {
+      "nodeId": "wnOb8RxbC",
+      "name": "Why Us Card"
+    },
+    {
+      "nodeId": "OCuC4zdet",
+      "name": "Back Button"
+    },
+    {
+      "nodeId": "zqf9VqyUj",
+      "name": "Link Button"
+    },
+    {
+      "nodeId": "ec943IPfb",
+      "name": "Benefits Tab Item"
+    },
+    {
+      "nodeId": "Z_9o_pJAO",
+      "name": "Tab Content"
+    },
+    {
+      "nodeId": "PbiZdi0Ao",
+      "name": "Load More Button (CMS)"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/Accent/Accent Color 1",
+      "light": "rgb(128, 102, 250)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent/Accent Color 2",
+      "light": "rgb(102, 76, 221)",
+      "dark": ""
+    },
+    {
+      "path": "/Border & Placeholder/Border Color",
+      "light": "rgb(229, 229, 229)",
+      "dark": ""
+    },
+    {
+      "path": "/Other/Black Color",
+      "light": "rgb(25, 25, 25)",
+      "dark": ""
+    },
+    {
+      "path": "/Text/Body Color",
+      "light": "rgb(82, 82, 82)",
+      "dark": ""
+    },
+    {
+      "path": "/Other/White Color",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent/Light Accent Color",
+      "light": "rgb(239, 240, 254)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent/Light Accent Color 2",
+      "light": "rgb(246, 246, 254)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent/Light Accent Color 3",
+      "light": "rgba(152, 130, 251, 0.3)",
+      "dark": ""
+    },
+    {
+      "path": "/Background/Light Background Color",
+      "light": "rgb(250, 250, 250)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent/Light Accent Color 4",
+      "light": "rgba(152, 130, 251, 0.15)",
+      "dark": ""
+    },
+    {
+      "path": "/Background/Light Background 2",
+      "light": "rgb(244, 244, 244)",
+      "dark": ""
+    },
+    {
+      "path": "/Border & Placeholder/Placeholder Text Color",
+      "light": "rgb(153, 153, 153)",
+      "dark": ""
+    },
+    {
+      "path": "/White Color",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Black Color",
+      "light": "rgb(0, 0, 0)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Headings/Heading 1",
+      "font": "FS;Manrope-bold",
+      "fontSize": "65px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.05em",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Headings (Article Page)/Heading 1 (Article Page)",
+      "font": "FS;Manrope-bold",
+      "fontSize": "35px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.05em",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Headings/Heading 2",
+      "font": "FS;Manrope-bold",
+      "fontSize": "30px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Headings (Article Page)/Heading 2 (Article Page)",
+      "font": "FS;Manrope-bold",
+      "fontSize": "30px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Headings/Heading 3",
+      "font": "FS;Manrope-bold",
+      "fontSize": "48px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Headings (Article Page)/Heading 3 (Article Page)",
+      "font": "FS;Manrope-semibold",
+      "fontSize": "25px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Headings/Heading 4",
+      "font": "FS;Manrope-bold",
+      "fontSize": "20px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Headings/Heading 4b",
+      "font": "FS;Manrope-bold",
+      "fontSize": "35px",
+      "lineHeight": "140%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Headings (Article Page)/Heading 4 (Article Page)",
+      "font": "FS;Manrope-bold",
+      "fontSize": "22px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Headings/Heading 5",
+      "font": "GF;Manrope-700",
+      "fontSize": "17px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h5"
+    },
+    {
+      "path": "/Headings/Heading 5b",
+      "font": "FS;Manrope-bold",
+      "fontSize": "18px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h5"
+    },
+    {
+      "path": "/Headings (Article Page)/Heading 5 (Article Page)",
+      "font": "GF;Manrope-700",
+      "fontSize": "19px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h5"
+    },
+    {
+      "path": "/Headings/Heading 6",
+      "font": "FS;Manrope-semibold",
+      "fontSize": "16px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h6"
+    },
+    {
+      "path": "/Headings (Article Page)/Heading 6 (Article Page)",
+      "font": "FS;Manrope-semibold",
+      "fontSize": "17px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h6"
+    },
+    {
+      "path": "/Text/Body 1 - Black Default (L)",
+      "font": "FS;Manrope-medium",
+      "fontSize": "18px",
+      "lineHeight": "1.8em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Text/Body 3 - White (M)",
+      "font": "FS;Manrope-semibold",
+      "fontSize": "16px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Text/Body 4 - White Bold (M)",
+      "font": "FS;Manrope-bold",
+      "fontSize": "16px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Text/Body 6 - White Bold (S)",
+      "font": "FS;Manrope-bold",
+      "fontSize": "14px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Text/Body 2 - Black (M)",
+      "font": "FS;Manrope-medium",
+      "fontSize": "16px",
+      "lineHeight": "1.7em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Text/Body 8 - Black Bold (XS)",
+      "font": "FS;Manrope-bold",
+      "fontSize": "11px",
+      "lineHeight": "145%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Text/Body 7 - White Medium Bold (S)",
+      "font": "FS;Manrope-medium",
+      "fontSize": "14px",
+      "lineHeight": "145%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Text/Body 5 - Black Medium Bold (M)",
+      "font": "FS;Manrope-medium",
+      "fontSize": "16px",
+      "lineHeight": "1.9em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 10,
+      "tag": "p"
+    }
+  ]
+}
+

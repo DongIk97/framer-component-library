@@ -1,0 +1,43 @@
+[
+  {
+    "path": "/Text Primary",
+    "light": "rgb(38, 38, 38)",
+    "dark": ""
+  },
+  {
+    "path": "/Green",
+    "light": "rgb(88, 101, 90)",
+    "dark": ""
+  },
+  {
+    "path": "/Text Secondary",
+    "light": "rgb(87, 87, 87)",
+    "dark": ""
+  },
+  {
+    "path": "/White",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Green (opacity 15%)",
+    "light": "rgba(89, 94, 102, 0.15)",
+    "dark": ""
+  },
+  {
+    "path": "/Off-White",
+    "light": "rgb(250, 250, 250)",
+    "dark": ""
+  },
+  {
+    "path": "/White (opacity 65%)",
+    "light": "rgba(255, 255, 255, 0.65)",
+    "dark": ""
+  },
+  {
+    "path": "/Gray (opacity 4%)",
+    "light": "rgba(87, 87, 87, 0.04)",
+    "dark": ""
+  }
+]
+

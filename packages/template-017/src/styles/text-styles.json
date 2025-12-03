@@ -1,0 +1,147 @@
+[
+  {
+    "path": "/Heading/Heading 1",
+    "font": "BI;Open Runde/Semibold/v0",
+    "fontSize": "76px",
+    "lineHeight": "120%",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Heading/Heading 2",
+    "font": "BI;Open Runde/Semibold/v0",
+    "fontSize": "52px",
+    "lineHeight": "120%",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 0,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading/Heading 3",
+    "font": "BI;Open Runde/Semibold/v0",
+    "fontSize": "40px",
+    "lineHeight": "120%",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Heading/Heading 4",
+    "font": "BI;Open Runde/Semibold/v0",
+    "fontSize": "32px",
+    "lineHeight": "120%",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Heading/Heading 5",
+    "font": "BI;Open Runde/Semibold/v0",
+    "fontSize": "28px",
+    "lineHeight": "140%",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 40,
+    "tag": "h5"
+  },
+  {
+    "path": "/Heading/Heading 6",
+    "font": "BI;Open Runde/Semibold/v0",
+    "fontSize": "20px",
+    "lineHeight": "140%",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 40,
+    "tag": "h6"
+  },
+  {
+    "path": "/Label & Eyebrow/Label",
+    "font": "BI;Open Runde/Semibold/v0",
+    "fontSize": "16px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body/Body Large",
+    "font": "BI;Open Runde/Regular/v0",
+    "fontSize": "18px",
+    "lineHeight": "150%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body/Body Normal",
+    "font": "BI;Open Runde/Regular/v0",
+    "fontSize": "16px",
+    "lineHeight": "150%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Special/Body Normal - Medium",
+    "font": "BI;Open Runde/Medium/v0",
+    "fontSize": "16px",
+    "lineHeight": "150%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body/Body Small",
+    "font": "BI;Open Runde/Regular/v0",
+    "fontSize": "14px",
+    "lineHeight": "150%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body/Body XS",
+    "font": "BI;Open Runde/Regular/v0",
+    "fontSize": "13px",
+    "lineHeight": "120%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body/Body XL",
+    "font": "BI;Open Runde/Regular/v0",
+    "fontSize": "20px",
+    "lineHeight": "150%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Special/Testimonials",
+    "font": "BI;Open Runde/Medium/v0",
+    "fontSize": "64px",
+    "lineHeight": "145%",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Label & Eyebrow/Eyebrow Large",
+    "font": "BI;Open Runde/Semibold/v0",
+    "fontSize": "15px",
+    "lineHeight": "125%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Label & Eyebrow/Eyebrow Small",
+    "font": "BI;Open Runde/Semibold/v0",
+    "fontSize": "12px",
+    "lineHeight": "125%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  }
+]
+

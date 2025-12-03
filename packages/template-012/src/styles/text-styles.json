@@ -1,0 +1,138 @@
+[
+  {
+    "path": "/Heading/Heading 1",
+    "font": "GF;Figtree-500",
+    "fontSize": "30px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h1"
+  },
+  {
+    "path": "/Heading/Heading 2",
+    "font": "GF;Figtree-500",
+    "fontSize": "26px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading/Heading 3",
+    "font": "GF;Figtree-500",
+    "fontSize": "22px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Heading/Heading 4",
+    "font": "GF;Figtree-500",
+    "fontSize": "20px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Heading/Heading 5",
+    "font": "GF;Figtree-500",
+    "fontSize": "18px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h5"
+  },
+  {
+    "path": "/Heading/Heading 6",
+    "font": "GF;Figtree-500",
+    "fontSize": "16px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h6"
+  },
+  {
+    "path": "/Section Heading/Section: Heading 1",
+    "font": "GF;Figtree-500",
+    "fontSize": "80px",
+    "lineHeight": "1em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h1"
+  },
+  {
+    "path": "/Section Heading/Section: Heading 2",
+    "font": "GF;Figtree-500",
+    "fontSize": "50px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h2"
+  },
+  {
+    "path": "/Section Heading/Section: Heading 3",
+    "font": "GF;Figtree-500",
+    "fontSize": "40px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Section Heading/Section: Subtitle",
+    "font": "GF;Figtree-500",
+    "fontSize": "20px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Section Heading/Small Heading",
+    "font": "GF;Figtree-regular",
+    "fontSize": "14px",
+    "lineHeight": "1.8em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Paragraph/Body",
+    "font": "GF;Figtree-regular",
+    "fontSize": "16px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "-0.01em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Paragraph/Body L",
+    "font": "GF;Figtree-regular",
+    "fontSize": "18px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "-0.01em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Paragraph/Link",
+    "font": "GF;Figtree-500",
+    "fontSize": "16px",
+    "lineHeight": "1.9em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/UI/Header",
+    "font": "GF;Figtree-regular",
+    "fontSize": "18px",
+    "lineHeight": "2em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 1.9,
+    "tag": "p"
+  }
+]
+

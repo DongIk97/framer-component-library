@@ -1,0 +1,395 @@
+{
+  "projectId": "f08b8103f07b8669",
+  "projectName": "Dreelio - Framer Template (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "obBLBu_h4",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "otG8ouHU2",
+      "path": "/blog",
+      "name": "Blog"
+    },
+    {
+      "nodeId": "XzDpWUuVS",
+      "path": "/contact-us",
+      "name": "Contact Us"
+    },
+    {
+      "nodeId": "XnXPxwXFP",
+      "path": "/privacy-policy",
+      "name": "Privacy Policy"
+    },
+    {
+      "nodeId": "hsgBIwJa9",
+      "path": "/terms-of-use",
+      "name": "Terms of Use"
+    },
+    {
+      "nodeId": "Wk3v0LVLV",
+      "path": "/404",
+      "name": "404"
+    },
+    {
+      "nodeId": "U_6gacitA",
+      "path": "/blog/:slug",
+      "name": "Blog Detail"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "BzRjVEVNk",
+      "name": "Component/Logo"
+    },
+    {
+      "nodeId": "cFMjlIqbS",
+      "name": "Burger Menu"
+    },
+    {
+      "nodeId": "h4JcoWJSF",
+      "name": "Main Button"
+    },
+    {
+      "nodeId": "Da7zCedh0",
+      "name": "Nav Bar"
+    },
+    {
+      "nodeId": "skwIbe3XL",
+      "name": "Nav Bar Item"
+    },
+    {
+      "nodeId": "H9kjIcX7F",
+      "name": "About App Toggle"
+    },
+    {
+      "nodeId": "dgJJ2Bw3u",
+      "name": "About App Carousel"
+    },
+    {
+      "nodeId": "OXxV3C0mQ",
+      "name": "Features Pill"
+    },
+    {
+      "nodeId": "VE7jZqmTQ",
+      "name": "Integrations Ticker"
+    },
+    {
+      "nodeId": "aqLL7JfDT",
+      "name": "Benefits Card"
+    },
+    {
+      "nodeId": "i6OaZyPko",
+      "name": "Pricing/Card"
+    },
+    {
+      "nodeId": "zhbQoWx_F",
+      "name": "Pricing/Tabs - Tab"
+    },
+    {
+      "nodeId": "LviDy3WEI",
+      "name": "Tabs"
+    },
+    {
+      "nodeId": "aSVT7nMKA",
+      "name": "Main Cards"
+    },
+    {
+      "nodeId": "ceNjEn0pZ",
+      "name": "Blog Card"
+    },
+    {
+      "nodeId": "e2TB71JKK",
+      "name": "Badge"
+    },
+    {
+      "nodeId": "qNOTomklG",
+      "name": "Community Card"
+    },
+    {
+      "nodeId": "hmZAdLJYc",
+      "name": "Banner"
+    },
+    {
+      "nodeId": "B9uyFXSMa",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "XrWQqo06r",
+      "name": "Social Media Button"
+    },
+    {
+      "nodeId": "RFnAbdfSq",
+      "name": "Back Button"
+    },
+    {
+      "nodeId": "kUJpWDUWj",
+      "name": "Selected Price"
+    },
+    {
+      "nodeId": "ugDauJtmh",
+      "name": "Reviews Card"
+    },
+    {
+      "nodeId": "AAFNBsmqF",
+      "name": "Form Button"
+    },
+    {
+      "nodeId": "WiH3d3HBs",
+      "name": "Big Review"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/Blue 30",
+      "light": "rgb(132, 185, 239)",
+      "dark": ""
+    },
+    {
+      "path": "/Blue 20",
+      "light": "rgb(156, 193, 231)",
+      "dark": ""
+    },
+    {
+      "path": "/Blue 10",
+      "light": "rgb(226, 236, 245)",
+      "dark": ""
+    },
+    {
+      "path": "/Blue 0",
+      "light": "rgb(237, 239, 240)",
+      "dark": ""
+    },
+    {
+      "path": "/Beige 40",
+      "light": "rgb(237, 223, 208)",
+      "dark": ""
+    },
+    {
+      "path": "/Beige 30",
+      "light": "rgb(244, 230, 218)",
+      "dark": ""
+    },
+    {
+      "path": "/Beige 20",
+      "light": "rgb(241, 235, 229)",
+      "dark": ""
+    },
+    {
+      "path": "/Beige 10",
+      "light": "rgb(244, 241, 238)",
+      "dark": ""
+    },
+    {
+      "path": "/Beige 0",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Neutral 30",
+      "light": "rgb(26, 22, 21)",
+      "dark": ""
+    },
+    {
+      "path": "/Neutral 20",
+      "light": "rgb(69, 63, 61)",
+      "dark": ""
+    },
+    {
+      "path": "/Neutral 10",
+      "light": "rgb(117, 113, 112)",
+      "dark": ""
+    },
+    {
+      "path": "/Stroke",
+      "light": "rgb(228, 226, 226)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark Brown",
+      "light": "rgb(97, 74, 68)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent Blue",
+      "light": "rgb(21, 108, 194)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent Yellow",
+      "light": "rgb(207, 141, 19)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent Green",
+      "light": "rgb(14, 161, 88)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent Brown",
+      "light": "rgb(117, 77, 41)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent Orange",
+      "light": "rgb(201, 80, 46)",
+      "dark": ""
+    },
+    {
+      "path": "/Bg White",
+      "light": "rgb(249, 248, 248)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Heading/Heading 1",
+      "font": "BI;Open Runde/Semibold/v0",
+      "fontSize": "76px",
+      "lineHeight": "120%",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading/Heading 2",
+      "font": "BI;Open Runde/Semibold/v0",
+      "fontSize": "52px",
+      "lineHeight": "120%",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 0,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading/Heading 3",
+      "font": "BI;Open Runde/Semibold/v0",
+      "fontSize": "40px",
+      "lineHeight": "120%",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading/Heading 4",
+      "font": "BI;Open Runde/Semibold/v0",
+      "fontSize": "32px",
+      "lineHeight": "120%",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Heading/Heading 5",
+      "font": "BI;Open Runde/Semibold/v0",
+      "fontSize": "28px",
+      "lineHeight": "140%",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 40,
+      "tag": "h5"
+    },
+    {
+      "path": "/Heading/Heading 6",
+      "font": "BI;Open Runde/Semibold/v0",
+      "fontSize": "20px",
+      "lineHeight": "140%",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 40,
+      "tag": "h6"
+    },
+    {
+      "path": "/Label & Eyebrow/Label",
+      "font": "BI;Open Runde/Semibold/v0",
+      "fontSize": "16px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body/Body Large",
+      "font": "BI;Open Runde/Regular/v0",
+      "fontSize": "18px",
+      "lineHeight": "150%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body/Body Normal",
+      "font": "BI;Open Runde/Regular/v0",
+      "fontSize": "16px",
+      "lineHeight": "150%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Special/Body Normal - Medium",
+      "font": "BI;Open Runde/Medium/v0",
+      "fontSize": "16px",
+      "lineHeight": "150%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body/Body Small",
+      "font": "BI;Open Runde/Regular/v0",
+      "fontSize": "14px",
+      "lineHeight": "150%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body/Body XS",
+      "font": "BI;Open Runde/Regular/v0",
+      "fontSize": "13px",
+      "lineHeight": "120%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body/Body XL",
+      "font": "BI;Open Runde/Regular/v0",
+      "fontSize": "20px",
+      "lineHeight": "150%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/Special/Testimonials",
+      "font": "BI;Open Runde/Medium/v0",
+      "fontSize": "64px",
+      "lineHeight": "145%",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Label & Eyebrow/Eyebrow Large",
+      "font": "BI;Open Runde/Semibold/v0",
+      "fontSize": "15px",
+      "lineHeight": "125%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Label & Eyebrow/Eyebrow Small",
+      "font": "BI;Open Runde/Semibold/v0",
+      "fontSize": "12px",
+      "lineHeight": "125%",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

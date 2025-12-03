@@ -1,0 +1,405 @@
+{
+  "projectId": "77b4374bbd753866",
+  "projectName": "landio (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "rw45HclDr",
+      "path": "/privacy",
+      "name": "Privacy"
+    },
+    {
+      "nodeId": "tAe0P1oJh",
+      "path": "/terms",
+      "name": "Terms"
+    },
+    {
+      "nodeId": "Ll1jg1CNp",
+      "path": "/blog",
+      "name": "Blog"
+    },
+    {
+      "nodeId": "HpCtf3B4U",
+      "path": "/blog/:slug",
+      "name": "Blog Detail"
+    },
+    {
+      "nodeId": "vWcR8omLG",
+      "path": "/404",
+      "name": "404"
+    },
+    {
+      "nodeId": "SoClmKkhe",
+      "path": "/contact",
+      "name": "Contact"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "vSZ7n3QnF",
+      "name": "main button"
+    },
+    {
+      "nodeId": "ghWmcU3Q4",
+      "name": "Nav / Nav"
+    },
+    {
+      "nodeId": "irupF5Jxe",
+      "name": "secondary button"
+    },
+    {
+      "nodeId": "wbHw6LNvF",
+      "name": "Nav / Nav Link"
+    },
+    {
+      "nodeId": "kDloua7zU",
+      "name": "CTA section"
+    },
+    {
+      "nodeId": "GkeTGQHDV",
+      "name": "Buttons / Menu Button"
+    },
+    {
+      "nodeId": "PhynHsUen",
+      "name": "Elements / Menu Icon"
+    },
+    {
+      "nodeId": "HRa_2U6GS",
+      "name": "Elements/social media"
+    },
+    {
+      "nodeId": "sW_YMOoNz",
+      "name": "Availability"
+    },
+    {
+      "nodeId": "NiUV28iph",
+      "name": "Logo box"
+    },
+    {
+      "nodeId": "rOlsEceWf",
+      "name": "Elements / Badge"
+    },
+    {
+      "nodeId": "nIzHdX8Y6",
+      "name": "review card"
+    },
+    {
+      "nodeId": "JZtpx7Nmg",
+      "name": "Cards/FAQ"
+    },
+    {
+      "nodeId": "cY7K4S8Mc",
+      "name": "Elements/FAQ Item"
+    },
+    {
+      "nodeId": "UhSqI2bKi",
+      "name": "pricing"
+    },
+    {
+      "nodeId": "OGkemn0H2",
+      "name": "pricing card"
+    },
+    {
+      "nodeId": "ukUMr75KR",
+      "name": "monthly & yearly"
+    },
+    {
+      "nodeId": "Ix5MkWr4G",
+      "name": "contact card"
+    },
+    {
+      "nodeId": "g2z1aoDnA",
+      "name": "submit"
+    },
+    {
+      "nodeId": "rQoyl_iEe",
+      "name": "Team card"
+    },
+    {
+      "nodeId": "T9yEeatv0",
+      "name": "Icon card"
+    },
+    {
+      "nodeId": "pTTadvMB0",
+      "name": "Updates card"
+    },
+    {
+      "nodeId": "Ykj3oY6N0",
+      "name": "Elements / Read More"
+    },
+    {
+      "nodeId": "Iq1uWtvsr",
+      "name": "Elements / Version"
+    },
+    {
+      "nodeId": "IUolV60rC",
+      "name": "Navigation / Footer"
+    },
+    {
+      "nodeId": "KuUrcl5x_",
+      "name": "logo"
+    },
+    {
+      "nodeId": "iWR0Rmd6I",
+      "name": "FAQ'S"
+    },
+    {
+      "nodeId": "OLoUGThIY",
+      "name": "Process"
+    },
+    {
+      "nodeId": "kp3q5qt1W",
+      "name": "Component / Step"
+    },
+    {
+      "nodeId": "TujYihCMK",
+      "name": "Testimonials"
+    },
+    {
+      "nodeId": "ZR5GmTG2h",
+      "name": "Testimonial card"
+    },
+    {
+      "nodeId": "BiOqFwtp3",
+      "name": "Stat card"
+    },
+    {
+      "nodeId": "uoeTJ6J6I",
+      "name": "Cards/ Feature Card 2"
+    },
+    {
+      "nodeId": "PKN4RQ74r",
+      "name": "Cards/ Feature Card 3"
+    },
+    {
+      "nodeId": "hxOKyxvzm",
+      "name": "Cards/ Feature Card 1"
+    },
+    {
+      "nodeId": "p1BSlpAY1",
+      "name": "Benefit card"
+    },
+    {
+      "nodeId": "VvtmXgo2A",
+      "name": "Get template (can delete this)"
+    },
+    {
+      "nodeId": "lHbHder1Y",
+      "name": "Load More"
+    },
+    {
+      "nodeId": "b7Y4gu_o0",
+      "name": "service card 1"
+    },
+    {
+      "nodeId": "lqE68dD30",
+      "name": "service 1"
+    },
+    {
+      "nodeId": "Ak69KrKVV",
+      "name": "service card 2"
+    },
+    {
+      "nodeId": "XKggOoX7W",
+      "name": "service 2"
+    },
+    {
+      "nodeId": "mp4fHASFw",
+      "name": "Icon card 2"
+    },
+    {
+      "nodeId": "nUahDm_mI",
+      "name": "Cards/Feature Card 1"
+    },
+    {
+      "nodeId": "yfYFZNV6I",
+      "name": "Cards/Feature Card 2"
+    },
+    {
+      "nodeId": "zDv36VPPW",
+      "name": "Strategy Card"
+    }
+  ],
+  "codeComponents": [
+    {
+      "codeFileId": "fe5ScI9",
+      "path": "Counter.tsx",
+      "name": "Counter"
+    }
+  ],
+  "codeOverrides": [
+    {
+      "codeFileId": "iSbg0hz",
+      "path": "Overflow_text.tsx",
+      "name": "withFourLineEllipsis"
+    },
+    {
+      "codeFileId": "GiABJlQ",
+      "path": "Two_line_wrap.tsx",
+      "name": "withTwoLineEllipsis"
+    }
+  ],
+  "colorStyles": [
+    {
+      "path": "/white | 100",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/bg",
+      "light": "rgb(4, 7, 13)",
+      "dark": ""
+    },
+    {
+      "path": "/text",
+      "light": "rgb(213, 219, 230)",
+      "dark": ""
+    },
+    {
+      "path": "/border",
+      "light": "rgba(216, 231, 242, 0.07)",
+      "dark": ""
+    },
+    {
+      "path": "/UI | 1",
+      "light": "rgb(16, 19, 28)",
+      "dark": ""
+    },
+    {
+      "path": "/UI | 2",
+      "light": "rgba(8, 9, 10, 0.75)",
+      "dark": ""
+    },
+    {
+      "path": "/light blue",
+      "light": "rgba(184, 199, 217, 0.5)",
+      "dark": ""
+    },
+    {
+      "path": "/blue",
+      "light": "rgb(166, 218, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/text | 70",
+      "light": "rgba(213, 219, 230, 0.7)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Heading 1",
+      "font": "Inter-Medium",
+      "fontSize": "72px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading 2",
+      "font": "Inter-Medium",
+      "fontSize": "44px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading 3",
+      "font": "Inter-Medium",
+      "fontSize": "28px",
+      "lineHeight": "120%",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading 3b",
+      "font": "GF;Inter-regular",
+      "fontSize": "32px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading 4",
+      "font": "Inter-Bold",
+      "fontSize": "22px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/p2 | regular",
+      "font": "Inter",
+      "fontSize": "14px",
+      "lineHeight": "30px",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/p4",
+      "font": "Inter-Medium",
+      "fontSize": "20px",
+      "lineHeight": "120%",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/p1 | semibold",
+      "font": "GF;Inter-600",
+      "fontSize": "16px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/p3",
+      "font": "Inter",
+      "fontSize": "12px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/p2 | medium",
+      "font": "Inter-Medium",
+      "fontSize": "14px",
+      "lineHeight": "22px",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/p1",
+      "font": "GF;Inter-regular",
+      "fontSize": "16px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/p1 | blog",
+      "font": "GF;Inter-regular",
+      "fontSize": "16px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

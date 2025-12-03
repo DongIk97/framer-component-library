@@ -1,0 +1,13 @@
+{
+  "fonts": [
+    {
+      "name": "Inter",
+      "weights": ["regular", "Medium", "Bold"]
+    },
+    {
+      "name": "Inter",
+      "weights": ["600", "regular"]
+    }
+  ]
+}
+

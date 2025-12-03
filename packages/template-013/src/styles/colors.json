@@ -1,0 +1,33 @@
+[
+  {
+    "path": "/Green",
+    "light": "rgb(31, 81, 76)",
+    "dark": ""
+  },
+  {
+    "path": "/White",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Black",
+    "light": "rgb(20, 20, 20)",
+    "dark": ""
+  },
+  {
+    "path": "/Grey",
+    "light": "rgb(99, 99, 99)",
+    "dark": ""
+  },
+  {
+    "path": "/white off",
+    "light": "rgb(250, 250, 250)",
+    "dark": ""
+  },
+  {
+    "path": "/Green Light",
+    "light": "rgb(237, 255, 227)",
+    "dark": ""
+  }
+]
+

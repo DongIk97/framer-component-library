@@ -1,0 +1,53 @@
+[
+  {
+    "path": "/Primary",
+    "light": "rgb(85, 137, 237)",
+    "dark": ""
+  },
+  {
+    "path": "/Black",
+    "light": "rgb(21, 21, 21)",
+    "dark": ""
+  },
+  {
+    "path": "/White",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Dark (300)",
+    "light": "rgb(51, 51, 51)",
+    "dark": ""
+  },
+  {
+    "path": "/Dark  (600)",
+    "light": "rgb(102, 102, 102)",
+    "dark": ""
+  },
+  {
+    "path": "/Dark (900)",
+    "light": "rgb(153, 153, 153)",
+    "dark": ""
+  },
+  {
+    "path": "/Primary Light",
+    "light": "rgb(230, 238, 253)",
+    "dark": ""
+  },
+  {
+    "path": "/Line Border",
+    "light": "rgb(237, 239, 243)",
+    "dark": ""
+  },
+  {
+    "path": "/Light Shade BG",
+    "light": "rgb(248, 249, 250)",
+    "dark": ""
+  },
+  {
+    "path": "/Secondary",
+    "light": "rgb(225, 37, 27)",
+    "dark": ""
+  }
+]
+

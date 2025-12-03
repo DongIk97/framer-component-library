@@ -1,0 +1,99 @@
+[
+  {
+    "path": "/Headings/Heading 1 - Jumbo",
+    "font": "FR;InterDisplay-SemiBold",
+    "fontSize": "90px",
+    "lineHeight": "1em",
+    "letterSpacing": "-0.04em",
+    "tag": "h1"
+  },
+  {
+    "path": "/Headings/Heading 1",
+    "font": "FR;InterDisplay-SemiBold",
+    "fontSize": "70px",
+    "lineHeight": "1em",
+    "letterSpacing": "-0.04em",
+    "tag": "h1"
+  },
+  {
+    "path": "/Headings/Heading 2",
+    "font": "FR;InterDisplay-Bold",
+    "fontSize": "48px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.04em",
+    "tag": "h2"
+  },
+  {
+    "path": "/Headings/Heading 3",
+    "font": "FR;InterDisplay-SemiBold",
+    "fontSize": "40px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.04em",
+    "tag": "h3"
+  },
+  {
+    "path": "/Headings/Heading 4",
+    "font": "FR;InterDisplay-Bold",
+    "fontSize": "32px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.04em",
+    "tag": "h4"
+  },
+  {
+    "path": "/Headings/Heading 5",
+    "font": "FR;InterDisplay-SemiBold",
+    "fontSize": "28px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.04em",
+    "tag": "h5"
+  },
+  {
+    "path": "/Headings/Heading 6",
+    "font": "FR;InterDisplay-SemiBold",
+    "fontSize": "22px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.02em",
+    "tag": "h6"
+  },
+  {
+    "path": "/Paragraphs/Text Default",
+    "font": "FS;Switzer-medium",
+    "fontSize": "16px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "tag": "p"
+  },
+  {
+    "path": "/Paragraphs/Text Strikethrough",
+    "font": "FS;Switzer-medium",
+    "fontSize": "16px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "tag": "p"
+  },
+  {
+    "path": "/Paragraphs/Text Medium",
+    "font": "FS;Switzer-medium",
+    "fontSize": "18px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "tag": "p"
+  },
+  {
+    "path": "/Paragraphs/Text Large",
+    "font": "FS;Switzer-medium",
+    "fontSize": "20px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "tag": "p"
+  },
+  {
+    "path": "/Paragraphs/Text Small",
+    "font": "FS;Switzer-medium",
+    "fontSize": "14px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "tag": "p"
+  }
+]
+

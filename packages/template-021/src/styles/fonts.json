@@ -1,0 +1,13 @@
+{
+  "fonts": [
+    {
+      "name": "InterDisplay",
+      "weights": ["SemiBold", "Bold"]
+    },
+    {
+      "name": "Switzer",
+      "weights": ["medium"]
+    }
+  ]
+}
+

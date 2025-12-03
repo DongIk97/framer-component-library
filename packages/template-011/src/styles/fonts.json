@@ -1,0 +1,21 @@
+{
+  "fonts": [
+    {
+      "name": "Satoshi",
+      "weights": ["regular", "medium"]
+    },
+    {
+      "name": "Plus Jakarta Sans",
+      "weights": ["600"]
+    },
+    {
+      "name": "Inter",
+      "weights": ["regular"]
+    },
+    {
+      "name": "InterDisplay",
+      "weights": ["regular"]
+    }
+  ]
+}
+

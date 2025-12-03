@@ -1,0 +1,25 @@
+// Auto-generated index file
+export { default as LayoutFooter } from './components/layout/footer'
+export { default as ElementsLogo } from './components/elements/logo'
+export { default as ElementsCursor } from './components/elements/cursor'
+export { default as FormButton } from './components/form/button'
+export { default as FormInputField } from './components/form/input-field'
+export { default as ElementsWindow } from './components/elements/window'
+export { default as ElementsButton } from './components/elements/button'
+export { default as ElementsPlayButton } from './components/elements/play-button'
+export { default as LayoutFaq } from './components/layout/faq'
+export { default as ElementsFaqItem } from './components/elements/faq-item'
+export { default as MiscBlurGradient } from './components/misc/blur-gradient'
+export { default as AssetsSocialIcon } from './components/assets/social-icon'
+export { default as AssetsIcon } from './components/assets/icon'
+export { default as FormCopy } from './components/form/copy'
+export { default as Pulse } from './code-components/Pulse'
+export { default as BorderGradient } from './code-components/BorderGradient'
+export { default as Counter } from './code-components/Counter'
+export { default as Countdown } from './code-components/Countdown'
+export { default as ThemeVariants } from './code-components/ThemeVariants'
+export { default as Confetti } from './code-components/Confetti'
+export { default as styles } from './components/styles.css'
+
+// Re-export all components as default
+export * from './components';

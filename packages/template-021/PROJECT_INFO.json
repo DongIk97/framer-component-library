@@ -1,0 +1,310 @@
+{
+  "projectId": "2291d812709c683a",
+  "projectName": "Draftr (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "YtHUPy4mW",
+      "path": "/404",
+      "name": "404"
+    },
+    {
+      "nodeId": "Z8j5OMB4f",
+      "path": "/about",
+      "name": "About"
+    },
+    {
+      "nodeId": "Ade3Wtq55",
+      "path": "/contact",
+      "name": "Contact"
+    },
+    {
+      "nodeId": "E1FSbtMh0",
+      "path": "/waitlist",
+      "name": "Waitlist"
+    },
+    {
+      "nodeId": "hS3c8RKCC",
+      "path": "/changelog",
+      "name": "Changelog"
+    },
+    {
+      "nodeId": "MUoh8sOu6",
+      "path": "/legal-pages/:slug",
+      "name": "Legal Pages"
+    },
+    {
+      "nodeId": "Wzg9nwyLg",
+      "path": "/blog",
+      "name": "Blog"
+    },
+    {
+      "nodeId": "RcDUbxAoB",
+      "path": "/blog/:slug",
+      "name": "Blog Detail"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "SAvtkQbB6",
+      "name": "Badge"
+    },
+    {
+      "nodeId": "W6y9wrJ3i",
+      "name": "Button"
+    },
+    {
+      "nodeId": "cO_padWkr",
+      "name": "Client Image"
+    },
+    {
+      "nodeId": "Mis12Rhz9",
+      "name": "Step Item"
+    },
+    {
+      "nodeId": "dYmouy_zs",
+      "name": "Icon Feature"
+    },
+    {
+      "nodeId": "BtXzgkBcZ",
+      "name": "Testimonial"
+    },
+    {
+      "nodeId": "DHbc3TdKr",
+      "name": "List Item"
+    },
+    {
+      "nodeId": "iGuBmb7NM",
+      "name": "Button Round Icon"
+    },
+    {
+      "nodeId": "DrkOvrqus",
+      "name": "Social Icon"
+    },
+    {
+      "nodeId": "U3tK4w8rL",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "R2rZYHugA",
+      "name": "Navigation"
+    },
+    {
+      "nodeId": "KIEhKBqap",
+      "name": "Counter Item"
+    },
+    {
+      "nodeId": "RTcs3sfRM",
+      "name": "Team Item"
+    },
+    {
+      "nodeId": "amvSbjGzg",
+      "name": "Button Form"
+    },
+    {
+      "nodeId": "qztcwyRvs",
+      "name": "Accordian"
+    },
+    {
+      "nodeId": "YtgONw0Y8",
+      "name": "Accordian Wrapper"
+    },
+    {
+      "nodeId": "QNaCahstN",
+      "name": "Feature Item One"
+    },
+    {
+      "nodeId": "XNdDWJBcS",
+      "name": "Feature Item Three"
+    },
+    {
+      "nodeId": "CJFG_4L7j",
+      "name": "Feature Item Two"
+    },
+    {
+      "nodeId": "kkgvDbYQD",
+      "name": "Pricing"
+    },
+    {
+      "nodeId": "VfgZ_mCUk",
+      "name": "Nav Links"
+    },
+    {
+      "nodeId": "F6lcFMRQk",
+      "name": "CTA Section"
+    },
+    {
+      "nodeId": "WRRuwqS_i",
+      "name": "Quote"
+    },
+    {
+      "nodeId": "cb3RcoBoZ",
+      "name": "Button Waitlist"
+    },
+    {
+      "nodeId": "dA6W3s4CD",
+      "name": "Blog"
+    },
+    {
+      "nodeId": "bDjvGE7hw",
+      "name": "Load More"
+    },
+    {
+      "nodeId": "HiXjK3PMy",
+      "name": "Remix Template Button"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/Primary",
+      "light": "rgb(82, 53, 239)",
+      "dark": ""
+    },
+    {
+      "path": "/Secondary",
+      "light": "rgb(135, 113, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark",
+      "light": "rgb(16, 16, 17)",
+      "dark": ""
+    },
+    {
+      "path": "/Gray 1",
+      "light": "rgb(43, 43, 44)",
+      "dark": ""
+    },
+    {
+      "path": "/Gray 2",
+      "light": "rgb(96, 98, 102)",
+      "dark": ""
+    },
+    {
+      "path": "/Gray 3",
+      "light": "rgb(167, 167, 167)",
+      "dark": ""
+    },
+    {
+      "path": "/Gray 4",
+      "light": "rgb(240, 242, 246)",
+      "dark": ""
+    },
+    {
+      "path": "/White",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Black",
+      "light": "rgb(0, 0, 0)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Headings/Heading 1 - Jumbo",
+      "font": "FR;InterDisplay-SemiBold",
+      "fontSize": "90px",
+      "lineHeight": "1em",
+      "letterSpacing": "-0.04em",
+      "tag": "h1"
+    },
+    {
+      "path": "/Headings/Heading 1",
+      "font": "FR;InterDisplay-SemiBold",
+      "fontSize": "70px",
+      "lineHeight": "1em",
+      "letterSpacing": "-0.04em",
+      "tag": "h1"
+    },
+    {
+      "path": "/Headings/Heading 2",
+      "font": "FR;InterDisplay-Bold",
+      "fontSize": "48px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.04em",
+      "tag": "h2"
+    },
+    {
+      "path": "/Headings/Heading 3",
+      "font": "FR;InterDisplay-SemiBold",
+      "fontSize": "40px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.04em",
+      "tag": "h3"
+    },
+    {
+      "path": "/Headings/Heading 4",
+      "font": "FR;InterDisplay-Bold",
+      "fontSize": "32px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.04em",
+      "tag": "h4"
+    },
+    {
+      "path": "/Headings/Heading 5",
+      "font": "FR;InterDisplay-SemiBold",
+      "fontSize": "28px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.04em",
+      "tag": "h5"
+    },
+    {
+      "path": "/Headings/Heading 6",
+      "font": "FR;InterDisplay-SemiBold",
+      "fontSize": "22px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.02em",
+      "tag": "h6"
+    },
+    {
+      "path": "/Paragraphs/Text Default",
+      "font": "FS;Switzer-medium",
+      "fontSize": "16px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "tag": "p"
+    },
+    {
+      "path": "/Paragraphs/Text Strikethrough",
+      "font": "FS;Switzer-medium",
+      "fontSize": "16px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "tag": "p"
+    },
+    {
+      "path": "/Paragraphs/Text Medium",
+      "font": "FS;Switzer-medium",
+      "fontSize": "18px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "tag": "p"
+    },
+    {
+      "path": "/Paragraphs/Text Large",
+      "font": "FS;Switzer-medium",
+      "fontSize": "20px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "tag": "p"
+    },
+    {
+      "path": "/Paragraphs/Text Small",
+      "font": "FS;Switzer-medium",
+      "fontSize": "14px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "tag": "p"
+    }
+  ]
+}
+

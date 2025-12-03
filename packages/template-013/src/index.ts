@@ -1,0 +1,25 @@
+// Auto-generated index file
+export { default as ButtonsNavlink } from './components/buttons/navlink'
+export { default as Button } from './components/button'
+export { default as PricingButton } from './components/pricing-button'
+export { default as Checkmark } from './components/checkmark'
+export { default as FormButton } from './components/form-button'
+export { default as Service } from './components/service'
+export { default as SectionFaq } from './components/section/faq'
+export { default as FaqItem } from './components/faq-item'
+export { default as WhyUs } from './components/why-us'
+export { default as Navbar } from './components/navbar'
+export { default as Label } from './components/label'
+export { default as Rating } from './components/rating'
+export { default as Feature } from './components/feature'
+export { default as Stats } from './components/stats'
+export { default as TeamMember } from './components/team-member'
+export { default as Logo } from './components/logo'
+export { default as FooterLink } from './components/footer-link'
+export { default as HowItWork } from './components/how-it-work'
+export { default as LinkButton } from './components/link-button'
+export { default as Footer } from './components/footer'
+export { default as styles } from './components/styles.css'
+
+// Re-export all components as default
+export * from './components';

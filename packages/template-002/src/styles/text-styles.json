@@ -1,0 +1,66 @@
+[
+  {
+    "path": "/Heading",
+    "font": "Inter-Medium",
+    "fontSize": "40px",
+    "lineHeight": "48px",
+    "letterSpacing": "-0.04em",
+    "paragraphSpacing": 40,
+    "tag": "h1"
+  },
+  {
+    "path": "/Heading 2",
+    "font": "Inter-Medium",
+    "fontSize": "28px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading 3",
+    "font": "Inter-Medium",
+    "fontSize": "22px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Body md",
+    "font": "Inter",
+    "fontSize": "15px",
+    "lineHeight": "24px",
+    "letterSpacing": "0.01em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body sm",
+    "font": "Inter",
+    "fontSize": "14px",
+    "lineHeight": "24px",
+    "letterSpacing": "0.01em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Button label",
+    "font": "Inter-Medium",
+    "fontSize": "15px",
+    "lineHeight": "24px",
+    "letterSpacing": "0.01em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Overline",
+    "font": "Inter-Medium",
+    "fontSize": "12px",
+    "lineHeight": "24px",
+    "letterSpacing": "0.04em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  }
+]
+

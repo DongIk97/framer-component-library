@@ -1,0 +1,68 @@
+[
+  {
+    "path": "/Main/Primary",
+    "light": "rgb(0, 255, 178)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/TextStronger",
+    "light": "rgb(0, 0, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/Text",
+    "light": "rgb(245, 245, 245)",
+    "dark": ""
+  },
+  {
+    "path": "/Main/Border",
+    "light": "rgb(32, 32, 38)",
+    "dark": ""
+  },
+  {
+    "path": "/Icon/IconStronger",
+    "light": "rgb(0, 0, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/Icon/Icon",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/TextWeak",
+    "light": "rgb(213, 213, 213)",
+    "dark": ""
+  },
+  {
+    "path": "/Background/Raised",
+    "light": "rgb(23, 23, 29)",
+    "dark": ""
+  },
+  {
+    "path": "/Background/Background",
+    "light": "rgb(8, 7, 14)",
+    "dark": ""
+  },
+  {
+    "path": "/Main/White-06",
+    "light": "rgba(255, 255, 255, 0.06)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/- value",
+    "light": "rgb(255, 0, 102)",
+    "dark": ""
+  },
+  {
+    "path": "/Main/Primary-04",
+    "light": "rgba(0, 255, 178, 0.04)",
+    "dark": ""
+  },
+  {
+    "path": "/Main/White-0",
+    "light": "rgba(255, 255, 255, 0)",
+    "dark": ""
+  }
+]
+

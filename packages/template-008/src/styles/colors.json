@@ -1,0 +1,53 @@
+[
+  {
+    "path": "/Heading",
+    "light": "rgb(251, 250, 252)",
+    "dark": ""
+  },
+  {
+    "path": "/Text",
+    "light": "rgb(153, 153, 153)",
+    "dark": ""
+  },
+  {
+    "path": "/Background",
+    "light": "rgb(10, 10, 10)",
+    "dark": ""
+  },
+  {
+    "path": "/Border",
+    "light": "rgba(255, 255, 255, 0.1)",
+    "dark": ""
+  },
+  {
+    "path": "/UI",
+    "light": "rgb(13, 13, 13)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent",
+    "light": "rgb(98, 20, 217)",
+    "dark": ""
+  },
+  {
+    "path": "/Pulse",
+    "light": "rgb(26, 255, 117)",
+    "dark": ""
+  },
+  {
+    "path": "/White",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Black",
+    "light": "rgb(0, 0, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/Black 12%",
+    "light": "rgba(0, 0, 0, 0.12)",
+    "dark": ""
+  }
+]
+

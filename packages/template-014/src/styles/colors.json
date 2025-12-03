@@ -1,0 +1,43 @@
+[
+  {
+    "path": "/Text/Primary",
+    "light": "rgb(19, 38, 27)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/Secondary",
+    "light": "rgb(94, 107, 100)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/Tertiary",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Background/Primary",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Background/Secondary (Cards)",
+    "light": "rgb(243, 246, 245)",
+    "dark": ""
+  },
+  {
+    "path": "/Background/Tertiary (Footer)",
+    "light": "rgb(19, 38, 27)",
+    "dark": ""
+  },
+  {
+    "path": "/Other/Border",
+    "light": "rgb(150, 150, 150)",
+    "dark": ""
+  },
+  {
+    "path": "/Other/Button Hover",
+    "light": "rgb(168, 86, 19)",
+    "dark": ""
+  }
+]
+

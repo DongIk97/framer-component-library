@@ -1,0 +1,73 @@
+[
+  {
+    "path": "/Dark 1",
+    "light": "rgb(18, 17, 17)",
+    "dark": ""
+  },
+  {
+    "path": "/Dark 2",
+    "light": "rgb(23, 23, 23)",
+    "dark": ""
+  },
+  {
+    "path": "/Dark 3",
+    "light": "rgb(41, 41, 41)",
+    "dark": ""
+  },
+  {
+    "path": "/Section Background",
+    "light": "rgb(15, 15, 15)",
+    "dark": ""
+  },
+  {
+    "path": "/Dark [75%]",
+    "light": "rgba(18, 17, 17, 0.75)",
+    "dark": ""
+  },
+  {
+    "path": "/Dark [12%]",
+    "light": "rgba(0, 0, 0, 0.12)",
+    "dark": ""
+  },
+  {
+    "path": "/White",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/White [65%]",
+    "light": "rgba(255, 255, 255, 0.65)",
+    "dark": ""
+  },
+  {
+    "path": "/Page Background",
+    "light": "rgb(255, 250, 245)",
+    "dark": ""
+  },
+  {
+    "path": "/Sand",
+    "light": "rgb(242, 239, 235)",
+    "dark": ""
+  },
+  {
+    "path": "/Sand 2",
+    "light": "rgb(217, 214, 208)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent",
+    "light": "rgb(255, 47, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/Blue",
+    "light": "rgb(0, 81, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Background Stripes",
+    "light": "rgba(0, 0, 0, 0.04)",
+    "dark": ""
+  }
+]
+

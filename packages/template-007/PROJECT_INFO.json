@@ -1,0 +1,362 @@
+{
+  "projectId": "c8f13ecf75496812",
+  "projectName": "Swiftrooter (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "zvc5DL6mZ",
+      "path": "/about-us",
+      "name": "About Us"
+    },
+    {
+      "nodeId": "wxQtycrKm",
+      "path": "/contact-us",
+      "name": "Contact Us"
+    },
+    {
+      "nodeId": "b2Ctwjybj",
+      "path": "/privacy-policy",
+      "name": "Privacy Policy"
+    },
+    {
+      "nodeId": "OUnzFJUT6",
+      "path": "/services/:slug",
+      "name": "Service Detail"
+    },
+    {
+      "nodeId": "Ay9jyAz8i",
+      "path": "/404",
+      "name": "404"
+    },
+    {
+      "nodeId": "NGOdHxYND",
+      "path": "/thank-you",
+      "name": "Thank You"
+    },
+    {
+      "nodeId": "BAV97f4G4",
+      "path": "/services",
+      "name": "Services"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "JJxWnN0eN",
+      "name": "Service Card"
+    },
+    {
+      "nodeId": "lp2RLuufg",
+      "name": "Badge"
+    },
+    {
+      "nodeId": "MVlmZSCGn",
+      "name": "Services Section"
+    },
+    {
+      "nodeId": "pDCAL83om",
+      "name": "Why Choose Card"
+    },
+    {
+      "nodeId": "rMBxHAhOH",
+      "name": "Video Component"
+    },
+    {
+      "nodeId": "qTj5mCxv7",
+      "name": "Nav"
+    },
+    {
+      "nodeId": "lTQptkoP6",
+      "name": "Primary Button"
+    },
+    {
+      "nodeId": "zWToLw34a",
+      "name": "Nav Button"
+    },
+    {
+      "nodeId": "A2iNxe3iX",
+      "name": "Steps Card"
+    },
+    {
+      "nodeId": "RheWfrKkl",
+      "name": "Testimonial Card"
+    },
+    {
+      "nodeId": "iVM9A0ghl",
+      "name": "Helper/FAQ Item"
+    },
+    {
+      "nodeId": "uTFhGB18e",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "HlHtYYSYC",
+      "name": "Elements/Play Button"
+    },
+    {
+      "nodeId": "HikL_2h1H",
+      "name": "Social Icon"
+    },
+    {
+      "nodeId": "eplCX0Ecn",
+      "name": "Review Star"
+    },
+    {
+      "nodeId": "zX2xntq3a",
+      "name": "Contact Ingo"
+    },
+    {
+      "nodeId": "u6eCVV8iU",
+      "name": "Team Expert Card"
+    },
+    {
+      "nodeId": "wlvjwpGz_",
+      "name": "Location Card"
+    },
+    {
+      "nodeId": "mr2VRjc33",
+      "name": "Secondary Button"
+    },
+    {
+      "nodeId": "k6qQa7idy",
+      "name": "Faqs Section"
+    },
+    {
+      "nodeId": "eq5duRhei",
+      "name": "Location Section"
+    },
+    {
+      "nodeId": "v82I2sS8d",
+      "name": "Formatted Text"
+    },
+    {
+      "nodeId": "IFaaXguay",
+      "name": "Get in Touch Card"
+    },
+    {
+      "nodeId": "Ulsyxhwrs",
+      "name": "Call Button"
+    },
+    {
+      "nodeId": "PiEJY7u0O",
+      "name": "Service Nav Button"
+    },
+    {
+      "nodeId": "oOWAMYINl",
+      "name": "Dropdown icon"
+    },
+    {
+      "nodeId": "gEC2rbgCh",
+      "name": "Promotional Card"
+    },
+    {
+      "nodeId": "fW94M1lKn",
+      "name": "Copy Code Button"
+    },
+    {
+      "nodeId": "f_Btsy7Dt",
+      "name": "Purchese Button"
+    },
+    {
+      "nodeId": "qZmWm1tMj",
+      "name": "Membership Container"
+    },
+    {
+      "nodeId": "W0fvZbmCs",
+      "name": "Request Call Form"
+    },
+    {
+      "nodeId": "K1njV9sLj",
+      "name": "Contact Form Button"
+    }
+  ],
+  "codeComponents": [
+    {
+      "codeFileId": "UVOnEKG",
+      "path": "Pulse.tsx",
+      "name": "Pulse"
+    },
+    {
+      "codeFileId": "CUcOuQs",
+      "path": "Counter.tsx",
+      "name": "Counter"
+    }
+  ],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/Primary",
+      "light": "rgb(85, 137, 237)",
+      "dark": ""
+    },
+    {
+      "path": "/Black",
+      "light": "rgb(21, 21, 21)",
+      "dark": ""
+    },
+    {
+      "path": "/White",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark (300)",
+      "light": "rgb(51, 51, 51)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark  (600)",
+      "light": "rgb(102, 102, 102)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark (900)",
+      "light": "rgb(153, 153, 153)",
+      "dark": ""
+    },
+    {
+      "path": "/Primary Light",
+      "light": "rgb(230, 238, 253)",
+      "dark": ""
+    },
+    {
+      "path": "/Line Border",
+      "light": "rgb(237, 239, 243)",
+      "dark": ""
+    },
+    {
+      "path": "/Light Shade BG",
+      "light": "rgb(248, 249, 250)",
+      "dark": ""
+    },
+    {
+      "path": "/Secondary",
+      "light": "rgb(225, 37, 27)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/H1",
+      "font": "Inter-SemiBold",
+      "fontSize": "58px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.2px",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/H2",
+      "font": "Inter-SemiBold",
+      "fontSize": "38px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "h2"
+    },
+    {
+      "path": "/H3",
+      "font": "Inter-Medium",
+      "fontSize": "32px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "h3"
+    },
+    {
+      "path": "/H4",
+      "font": "Inter-Medium",
+      "fontSize": "22px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Heading 5",
+      "font": "Inter-Bold",
+      "fontSize": "18px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h5"
+    },
+    {
+      "path": "/20px Medium",
+      "font": "Inter-Medium",
+      "fontSize": "20px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/18px Medium",
+      "font": "Inter-Medium",
+      "fontSize": "18px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/18px Regular",
+      "font": "Inter",
+      "fontSize": "18px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/16px Medium",
+      "font": "Inter-Medium",
+      "fontSize": "16px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/16px Regular",
+      "font": "Inter",
+      "fontSize": "16px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/14px Medium",
+      "font": "Inter-Medium",
+      "fontSize": "14px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/14px Regular",
+      "font": "Inter",
+      "fontSize": "14px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/12px Medium",
+      "font": "Inter-Medium",
+      "fontSize": "12px",
+      "lineHeight": "20px",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

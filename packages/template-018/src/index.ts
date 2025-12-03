@@ -1,0 +1,28 @@
+// Auto-generated index file
+export { default as MenuItem } from './components/menu-item'
+export { default as SocialIcon } from './components/social-icon'
+export { default as SiteLogo } from './components/site-logo'
+export { default as Header } from './components/header'
+export { default as Footer } from './components/footer'
+export { default as Dropdown } from './components/dropdown'
+export { default as Button } from './components/button'
+export { default as Cta } from './components/cta'
+export { default as SingleFaq } from './components/single-faq'
+export { default as Faqs } from './components/faqs'
+export { default as SingleFeature } from './components/single-feature'
+export { default as FeatureTag } from './components/feature-tag'
+export { default as PricingTable } from './components/pricing-table'
+export { default as ReviewCard } from './components/review-card'
+export { default as CheckList } from './components/check-list'
+export { default as StatCard } from './components/stat-card'
+export { default as ContentCard } from './components/content-card'
+export { default as InsightsCard } from './components/insights-card'
+export { default as DataTab } from './components/data-tab'
+export { default as BrandTicker } from './components/brand-ticker'
+export { default as Dashboard } from './components/dashboard'
+export { default as TabMenu } from './components/tab-menu'
+export { default as BuyTemplateButton2 } from './components/buy-template-button-2'
+export { default as styles } from './components/styles.css'
+
+// Re-export all components as default
+export * from './components';

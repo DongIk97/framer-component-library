@@ -1,0 +1,66 @@
+[
+  {
+    "path": "/Headings/Heading 1",
+    "font": "FS;Poppins-regular",
+    "fontSize": "80px",
+    "lineHeight": "1em",
+    "letterSpacing": "-0.05em",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Headings/Heading 2",
+    "font": "FS;Poppins-regular",
+    "fontSize": "48px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.04em",
+    "paragraphSpacing": 40,
+    "tag": "h2"
+  },
+  {
+    "path": "/Headings/Heading 3",
+    "font": "FS;Poppins-regular",
+    "fontSize": "32px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Headings/Heading 4",
+    "font": "FS;Poppins-regular",
+    "fontSize": "24px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Body/Body",
+    "font": "FS;Poppins-regular",
+    "fontSize": "16px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body/Body Large",
+    "font": "FS;Poppins-regular",
+    "fontSize": "18px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body/Body Small",
+    "font": "FS;Poppins-regular",
+    "fontSize": "14px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  }
+]
+

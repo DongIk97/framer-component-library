@@ -1,0 +1,93 @@
+[
+  {
+    "path": "/Body",
+    "font": "GF;DM Sans-regular",
+    "fontSize": "16px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "-0.1px",
+    "paragraphSpacing": 16,
+    "tag": "p"
+  },
+  {
+    "path": "/Button",
+    "font": "GF;DM Sans-500",
+    "fontSize": "16px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Heading 2",
+    "font": "GF;Libre Baskerville-italic",
+    "fontSize": "64px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-2px",
+    "paragraphSpacing": 0,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading 1",
+    "font": "GF;Libre Baskerville-italic",
+    "fontSize": "80px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-2px",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Heading 3",
+    "font": "GF;Libre Baskerville-700",
+    "fontSize": "40px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.01em",
+    "paragraphSpacing": 56,
+    "tag": "h3"
+  },
+  {
+    "path": "/Heading 4",
+    "font": "GF;Libre Baskerville-italic",
+    "fontSize": "28px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.04em",
+    "paragraphSpacing": 34,
+    "tag": "h4"
+  },
+  {
+    "path": "/Heading 5",
+    "font": "GF;DM Sans-500",
+    "fontSize": "36px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 16,
+    "tag": "h5"
+  },
+  {
+    "path": "/Heading 6",
+    "font": "GF;DM Sans-500",
+    "fontSize": "24px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 8,
+    "tag": "h6"
+  },
+  {
+    "path": "/Small Label",
+    "font": "GF;DM Sans-700",
+    "fontSize": "13px",
+    "lineHeight": "1em",
+    "letterSpacing": "0.21em",
+    "paragraphSpacing": 0,
+    "tag": "h6"
+  },
+  {
+    "path": "/Body Large",
+    "font": "GF;DM Sans-regular",
+    "fontSize": "20px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "-0.2px",
+    "paragraphSpacing": 8,
+    "tag": "p"
+  }
+]
+

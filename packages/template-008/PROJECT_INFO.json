@@ -1,0 +1,275 @@
+{
+  "projectId": "93896a5c4da7ac3a",
+  "projectName": "Limitless (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "k2_VN0i0s",
+      "path": "/tutorials",
+      "name": "Tutorials"
+    },
+    {
+      "nodeId": "tIUqB8oYE",
+      "path": "/404",
+      "name": "404"
+    },
+    {
+      "nodeId": "yYla3htJR",
+      "path": "/coming-soon",
+      "name": "Coming Soon"
+    },
+    {
+      "nodeId": "Rcl9GL45t",
+      "path": "/contact",
+      "name": "Contact"
+    },
+    {
+      "nodeId": "Mw2Q_neZP",
+      "path": "/legal",
+      "name": "Legal"
+    },
+    {
+      "nodeId": "NGKxYtLvO",
+      "path": "/about",
+      "name": "About"
+    },
+    {
+      "nodeId": "KE2eu5UUp",
+      "path": "/blog",
+      "name": "Blog"
+    },
+    {
+      "nodeId": "udz6QrRhf",
+      "path": "/blog/:slug",
+      "name": "Blog Detail"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "vf5tqoe0G",
+      "name": "Navigation/Navigation"
+    },
+    {
+      "nodeId": "lyAIxI4yA",
+      "name": "Navigation/Link"
+    },
+    {
+      "nodeId": "h9up4_pFN",
+      "name": "Buttons/Button"
+    },
+    {
+      "nodeId": "l4A83gz4M",
+      "name": "Navigation/Hamburger"
+    },
+    {
+      "nodeId": "F5zSwZv4k",
+      "name": "Elements/Badge"
+    },
+    {
+      "nodeId": "NTnnNbl8L",
+      "name": "Elements/Stars"
+    },
+    {
+      "nodeId": "tz2RGqDgb",
+      "name": "Elements/Category"
+    },
+    {
+      "nodeId": "P3MdA8311",
+      "name": "Elements/Created By"
+    },
+    {
+      "nodeId": "yFbHwPrVJ",
+      "name": "Elements/Activity Indicator"
+    },
+    {
+      "nodeId": "tDERwoxqv",
+      "name": "Elements/Feature"
+    },
+    {
+      "nodeId": "LhzcKnvdP",
+      "name": "Elements/Pricing Card"
+    },
+    {
+      "nodeId": "tv4CjiL17",
+      "name": "Elements/Toggle"
+    },
+    {
+      "nodeId": "nVfpnIzLz",
+      "name": "Footer/Copyright"
+    },
+    {
+      "nodeId": "FHan9TuX7",
+      "name": "Elements/FAQ"
+    },
+    {
+      "nodeId": "m5NX1jlU4",
+      "name": "Footer/Footer"
+    },
+    {
+      "nodeId": "yCZBCUPAG",
+      "name": "Elements/Tutorial"
+    },
+    {
+      "nodeId": "YX0U4uThN",
+      "name": "Footer/Tutorial Footer"
+    },
+    {
+      "nodeId": "ErEia6_jq",
+      "name": "Footer/Mini Footer"
+    },
+    {
+      "nodeId": "QNaHjhEH6",
+      "name": "Button"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [
+    {
+      "codeFileId": "M0RV_GQ",
+      "path": "Follow.tsx",
+      "name": "Follow"
+    },
+    {
+      "codeFileId": "FDnjvTu",
+      "path": "TableOfContent.tsx",
+      "name": "TableOfContent"
+    },
+    {
+      "codeFileId": "uWqsQ2i",
+      "path": "Class.tsx",
+      "name": "Class"
+    }
+  ],
+  "colorStyles": [
+    {
+      "path": "/Heading",
+      "light": "rgb(251, 250, 252)",
+      "dark": ""
+    },
+    {
+      "path": "/Text",
+      "light": "rgb(153, 153, 153)",
+      "dark": ""
+    },
+    {
+      "path": "/Background",
+      "light": "rgb(10, 10, 10)",
+      "dark": ""
+    },
+    {
+      "path": "/Border",
+      "light": "rgba(255, 255, 255, 0.1)",
+      "dark": ""
+    },
+    {
+      "path": "/UI",
+      "light": "rgb(13, 13, 13)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent",
+      "light": "rgb(98, 20, 217)",
+      "dark": ""
+    },
+    {
+      "path": "/Pulse",
+      "light": "rgb(26, 255, 117)",
+      "dark": ""
+    },
+    {
+      "path": "/White",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Black",
+      "light": "rgb(0, 0, 0)",
+      "dark": ""
+    },
+    {
+      "path": "/Black 12%",
+      "light": "rgba(0, 0, 0, 0.12)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Heading 1",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "48px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "-0.05em",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading 2",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "36px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading 3",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "28px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 48,
+      "tag": "h3"
+    },
+    {
+      "path": "/Body (XXS)",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "16px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 24,
+      "tag": "p"
+    },
+    {
+      "path": "/Body (XS)",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "18px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body (S)",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "20px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body (M)",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "22px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body (L)",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "28px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

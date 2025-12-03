@@ -1,0 +1,40 @@
+{
+  "projectId": "14e40946f0954aed",
+  "projectName": "Waitlister (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "ar8t8Udco",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "ckjyS16ZO",
+      "path": "/404",
+      "name": "404"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "ZR4K6pvP3",
+      "name": "Created By"
+    },
+    {
+      "nodeId": "iuN8xx3lH",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "aNhyhZt0A",
+      "name": "Badge"
+    },
+    {
+      "nodeId": "ZtXleVxvb",
+      "name": "Button"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [],
+  "colorStyles": [],
+  "textStyles": []
+}
+

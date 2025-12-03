@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/white | 100",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Black",
+    "light": "rgb(0, 0, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/Border",
+    "light": "rgba(255, 255, 255, 0.1)",
+    "dark": ""
+  },
+  {
+    "path": "/nav bg",
+    "light": "rgba(0, 0, 0, 0.8)",
+    "dark": ""
+  },
+  {
+    "path": "/white 65",
+    "light": "rgba(255, 255, 255, 0.65)",
+    "dark": ""
+  },
+  {
+    "path": "/card bg",
+    "light": "rgb(13, 13, 13)",
+    "dark": ""
+  },
+  {
+    "path": "/Star color",
+    "light": "rgb(255, 215, 0)",
+    "dark": ""
+  }
+]
+

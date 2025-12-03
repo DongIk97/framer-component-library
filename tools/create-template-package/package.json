@@ -1,0 +1,9 @@
+{
+  "name": "@framer-library/create-template-package",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "create": "node src/index.js"
+  }
+}
+

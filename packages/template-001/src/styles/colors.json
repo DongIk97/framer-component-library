@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/Off-White",
+    "light": "rgb(248, 246, 243)",
+    "dark": ""
+  },
+  {
+    "path": "/Orange",
+    "light": "rgb(255, 89, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/Light Grey",
+    "light": "rgb(95, 101, 102)",
+    "dark": ""
+  },
+  {
+    "path": "/Deep Blue",
+    "light": "rgb(0, 22, 102)",
+    "dark": ""
+  },
+  {
+    "path": "/Dark Charcoal",
+    "light": "rgb(42, 49, 50)",
+    "dark": ""
+  },
+  {
+    "path": "/Light Blue",
+    "light": "rgb(202, 220, 252)",
+    "dark": ""
+  },
+  {
+    "path": "/Light Grey Super",
+    "light": "rgb(235, 233, 228)",
+    "dark": ""
+  }
+]
+

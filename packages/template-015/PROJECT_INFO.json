@@ -1,0 +1,348 @@
+{
+  "projectId": "eb03f6f4a31bbcc8",
+  "projectName": "Wallet Template (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "Fl6yrjvpP",
+      "path": "/blog",
+      "name": "Blog"
+    },
+    {
+      "nodeId": "SnVPyW5ou",
+      "path": "/blog/:slug",
+      "name": "Blog Detail"
+    },
+    {
+      "nodeId": "fdAzj6m95",
+      "path": "/support",
+      "name": "Support"
+    },
+    {
+      "nodeId": "gYrhetWRH",
+      "path": "/404",
+      "name": "404"
+    },
+    {
+      "nodeId": "UawE2tXef",
+      "path": "/thank-you",
+      "name": "Thank You"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "udd2pzObo",
+      "name": "Screen Content"
+    },
+    {
+      "nodeId": "MRyhKy2pa",
+      "name": "Navigation / Navbar"
+    },
+    {
+      "nodeId": "gDM_r_gfc",
+      "name": "Navigation / Navbar | Tab"
+    },
+    {
+      "nodeId": "rNJkHHMI4",
+      "name": "Button | Navbar"
+    },
+    {
+      "nodeId": "X4JOoPrvh",
+      "name": "Cards / Feature"
+    },
+    {
+      "nodeId": "iHlFRSHoL",
+      "name": "3D Grid / 3D Image 05"
+    },
+    {
+      "nodeId": "JDh8EGth_",
+      "name": "3D Grid / 3D Image 01"
+    },
+    {
+      "nodeId": "S7AsQ1hjn",
+      "name": "3D Grid / 3D Image 03"
+    },
+    {
+      "nodeId": "zf0iBB7K8",
+      "name": "3D Grid / 3D Image 04"
+    },
+    {
+      "nodeId": "dBKd7MjeD",
+      "name": "3D Grid / 3D Image 06"
+    },
+    {
+      "nodeId": "DjKvXgAsT",
+      "name": "3D Grid / 3D Image 02"
+    },
+    {
+      "nodeId": "ETgg_N0T5",
+      "name": "Features/Features Section"
+    },
+    {
+      "nodeId": "G3PO2gKJ7",
+      "name": "Features / Features | Tabs"
+    },
+    {
+      "nodeId": "pOhTsbz6n",
+      "name": "Bento Grid / Bento Card 3"
+    },
+    {
+      "nodeId": "Qo0g1pCgz",
+      "name": "Bento Grid / Bento Card 1"
+    },
+    {
+      "nodeId": "OGzyxVWBo",
+      "name": "Bento Grid / Bento Card 2"
+    },
+    {
+      "nodeId": "povMj0kro",
+      "name": "Bento Grid / Bento Card Quote"
+    },
+    {
+      "nodeId": "T5xd20GSJ",
+      "name": "Browser Icons"
+    },
+    {
+      "nodeId": "pYNeInGha",
+      "name": "Cards / Browsers"
+    },
+    {
+      "nodeId": "XTXdeOyhE",
+      "name": "Forms / Email Form"
+    },
+    {
+      "nodeId": "PPNVUycLl",
+      "name": "Integrations"
+    },
+    {
+      "nodeId": "aFi6U3Tpb",
+      "name": "Badges / Badge"
+    },
+    {
+      "nodeId": "tygfyDK7m",
+      "name": "Cards / Card | Blog"
+    },
+    {
+      "nodeId": "rSqJAFRm1",
+      "name": "Button | Read More"
+    },
+    {
+      "nodeId": "sOcqPqDUU",
+      "name": "Button | Form"
+    },
+    {
+      "nodeId": "tCOsB_cx3",
+      "name": "Navigation / Footer"
+    },
+    {
+      "nodeId": "ppQoSmbbq",
+      "name": "Cards / Social Media Card"
+    },
+    {
+      "nodeId": "cn3iCb0RL",
+      "name": "Button | Hero"
+    },
+    {
+      "nodeId": "FalrpEmll",
+      "name": "Device"
+    },
+    {
+      "nodeId": "EkM0gazg6",
+      "name": "Button | Dark"
+    },
+    {
+      "nodeId": "nsORrzKvz",
+      "name": "Social Icon"
+    },
+    {
+      "nodeId": "rv15JlBGj",
+      "name": "Author"
+    },
+    {
+      "nodeId": "Xhp1zhDYg",
+      "name": "Next <> Previous"
+    },
+    {
+      "nodeId": "rNZJGZw0a",
+      "name": "Button | Back"
+    }
+  ],
+  "codeComponents": [
+    {
+      "codeFileId": "wcysWVi",
+      "path": "Progress_Bar_1.tsx",
+      "name": "Progress_Bar_1"
+    }
+  ],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/Dark 1",
+      "light": "rgb(18, 17, 17)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark 2",
+      "light": "rgb(23, 23, 23)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark 3",
+      "light": "rgb(41, 41, 41)",
+      "dark": ""
+    },
+    {
+      "path": "/Section Background",
+      "light": "rgb(15, 15, 15)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark [75%]",
+      "light": "rgba(18, 17, 17, 0.75)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark [12%]",
+      "light": "rgba(0, 0, 0, 0.12)",
+      "dark": ""
+    },
+    {
+      "path": "/White",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/White [65%]",
+      "light": "rgba(255, 255, 255, 0.65)",
+      "dark": ""
+    },
+    {
+      "path": "/Page Background",
+      "light": "rgb(255, 250, 245)",
+      "dark": ""
+    },
+    {
+      "path": "/Sand",
+      "light": "rgb(242, 239, 235)",
+      "dark": ""
+    },
+    {
+      "path": "/Sand 2",
+      "light": "rgb(217, 214, 208)",
+      "dark": ""
+    },
+    {
+      "path": "/Accent",
+      "light": "rgb(255, 47, 0)",
+      "dark": ""
+    },
+    {
+      "path": "/Blue",
+      "light": "rgb(0, 81, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Background Stripes",
+      "light": "rgba(0, 0, 0, 0.04)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Heading 1",
+      "font": "GF;Figtree-500",
+      "fontSize": "88px",
+      "lineHeight": "0.97em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading 2",
+      "font": "GF;Figtree-variable-regular",
+      "fontSize": "44px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading 3",
+      "font": "GF;Figtree-500",
+      "fontSize": "32px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading 4",
+      "font": "GF;Figtree-500",
+      "fontSize": "24px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Navigation",
+      "font": "GF;Figtree-500",
+      "fontSize": "15px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body XL",
+      "font": "GF;Figtree-500",
+      "fontSize": "20px",
+      "lineHeight": "1.45em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body L",
+      "font": "GF;Figtree-500",
+      "fontSize": "18px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body M",
+      "font": "GF;Figtree-500",
+      "fontSize": "16px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body S",
+      "font": "GF;Figtree-500",
+      "fontSize": "14px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Mono",
+      "font": "GF;Geist Mono-500",
+      "fontSize": "18px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

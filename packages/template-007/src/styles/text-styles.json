@@ -1,0 +1,120 @@
+[
+  {
+    "path": "/H1",
+    "font": "Inter-SemiBold",
+    "fontSize": "58px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.2px",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/H2",
+    "font": "Inter-SemiBold",
+    "fontSize": "38px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "h2"
+  },
+  {
+    "path": "/H3",
+    "font": "Inter-Medium",
+    "fontSize": "32px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "h3"
+  },
+  {
+    "path": "/H4",
+    "font": "Inter-Medium",
+    "fontSize": "22px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Heading 5",
+    "font": "Inter-Bold",
+    "fontSize": "18px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.04em",
+    "paragraphSpacing": 40,
+    "tag": "h5"
+  },
+  {
+    "path": "/20px Medium",
+    "font": "Inter-Medium",
+    "fontSize": "20px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/18px Medium",
+    "font": "Inter-Medium",
+    "fontSize": "18px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/18px Regular",
+    "font": "Inter",
+    "fontSize": "18px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/16px Medium",
+    "font": "Inter-Medium",
+    "fontSize": "16px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/16px Regular",
+    "font": "Inter",
+    "fontSize": "16px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/14px Medium",
+    "font": "Inter-Medium",
+    "fontSize": "14px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/14px Regular",
+    "font": "Inter",
+    "fontSize": "14px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/12px Medium",
+    "font": "Inter-Medium",
+    "fontSize": "12px",
+    "lineHeight": "20px",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  }
+]
+

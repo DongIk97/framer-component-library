@@ -1,0 +1,43 @@
+[
+  {
+    "path": "/Site/Accent",
+    "light": "rgb(243, 224, 99)",
+    "dark": ""
+  },
+  {
+    "path": "/Site/Dark Blue",
+    "light": "rgb(24, 79, 161)",
+    "dark": ""
+  },
+  {
+    "path": "/Site/Dark Blue 2",
+    "light": "rgb(29, 101, 209)",
+    "dark": ""
+  },
+  {
+    "path": "/Site/Light Blue",
+    "light": "rgb(230, 238, 250)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/Heading",
+    "light": "rgb(0, 0, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/Heading: Light",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/Body",
+    "light": "rgb(85, 85, 85)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/Body: Light",
+    "light": "rgb(204, 204, 204)",
+    "dark": ""
+  }
+]
+

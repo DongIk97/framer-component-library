@@ -1,0 +1,165 @@
+[
+  {
+    "path": "/Display Heading 01",
+    "font": "FR;InterDisplay-Medium",
+    "fontSize": "90px",
+    "lineHeight": "1em",
+    "letterSpacing": "-4px",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Display Heading 02",
+    "font": "FR;InterDisplay-Medium",
+    "fontSize": "60px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-2px",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Heading 2",
+    "font": "FR;InterDisplay-Medium",
+    "fontSize": "48px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-2px",
+    "paragraphSpacing": 0,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading 2 small",
+    "font": "FR;InterDisplay-Medium",
+    "fontSize": "36px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-1px",
+    "paragraphSpacing": 0,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading 2b",
+    "font": "FR;InterDisplay-SemiBold",
+    "fontSize": "40px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-1px",
+    "paragraphSpacing": 0,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading 3",
+    "font": "FR;InterDisplay-Medium",
+    "fontSize": "36px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-1px",
+    "paragraphSpacing": 0,
+    "tag": "h3"
+  },
+  {
+    "path": "/Heading 4 large",
+    "font": "Inter-Medium",
+    "fontSize": "32px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-1.7px",
+    "paragraphSpacing": 0,
+    "tag": "h4"
+  },
+  {
+    "path": "/Heading 4",
+    "font": "FR;InterDisplay-Medium",
+    "fontSize": "24px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.5px",
+    "paragraphSpacing": 0,
+    "tag": "h4"
+  },
+  {
+    "path": "/Body 20px Medium",
+    "font": "Inter-Medium",
+    "fontSize": "20px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 20px Regular",
+    "font": "Inter",
+    "fontSize": "20px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "-0.5px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 18px Bold",
+    "font": "Inter-SemiBold",
+    "fontSize": "18px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "-0.5px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 18px Medium",
+    "font": "Inter-Medium",
+    "fontSize": "18px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 18px Regular",
+    "font": "Inter",
+    "fontSize": "18px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "-0.5px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 16px Bold",
+    "font": "Inter-SemiBold",
+    "fontSize": "16px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 16px Medium",
+    "font": "Inter-Medium",
+    "fontSize": "16px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 16px Regular",
+    "font": "Inter",
+    "fontSize": "16px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 14,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 14px Medium",
+    "font": "Inter-Medium",
+    "fontSize": "14px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 14px Regular",
+    "font": "Inter",
+    "fontSize": "14px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  }
+]
+

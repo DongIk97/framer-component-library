@@ -1,0 +1,78 @@
+[
+  {
+    "path": "/Accent/Accent Color 1",
+    "light": "rgb(128, 102, 250)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent/Accent Color 2",
+    "light": "rgb(102, 76, 221)",
+    "dark": ""
+  },
+  {
+    "path": "/Border & Placeholder/Border Color",
+    "light": "rgb(229, 229, 229)",
+    "dark": ""
+  },
+  {
+    "path": "/Other/Black Color",
+    "light": "rgb(25, 25, 25)",
+    "dark": ""
+  },
+  {
+    "path": "/Text/Body Color",
+    "light": "rgb(82, 82, 82)",
+    "dark": ""
+  },
+  {
+    "path": "/Other/White Color",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent/Light Accent Color",
+    "light": "rgb(239, 240, 254)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent/Light Accent Color 2",
+    "light": "rgb(246, 246, 254)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent/Light Accent Color 3",
+    "light": "rgba(152, 130, 251, 0.3)",
+    "dark": ""
+  },
+  {
+    "path": "/Background/Light Background Color",
+    "light": "rgb(250, 250, 250)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent/Light Accent Color 4",
+    "light": "rgba(152, 130, 251, 0.15)",
+    "dark": ""
+  },
+  {
+    "path": "/Background/Light Background 2",
+    "light": "rgb(244, 244, 244)",
+    "dark": ""
+  },
+  {
+    "path": "/Border & Placeholder/Placeholder Text Color",
+    "light": "rgb(153, 153, 153)",
+    "dark": ""
+  },
+  {
+    "path": "/White Color",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Black Color",
+    "light": "rgb(0, 0, 0)",
+    "dark": ""
+  }
+]
+

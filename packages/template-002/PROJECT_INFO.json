@@ -1,0 +1,277 @@
+{
+  "projectId": "21de5e532843f787",
+  "projectName": "Wait (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "VUdKVxKKL",
+      "path": "/thanks",
+      "name": "Thanks"
+    },
+    {
+      "nodeId": "jX3ksAa6I",
+      "path": "/404",
+      "name": "404"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "bEQ2coNIM",
+      "name": "Layout/Footer"
+    },
+    {
+      "nodeId": "J43O2dMrn",
+      "name": "Elements/Logo"
+    },
+    {
+      "nodeId": "JRhVqE77l",
+      "name": "Elements/Cursor"
+    },
+    {
+      "nodeId": "G9b5CLzyM",
+      "name": "Form/Button"
+    },
+    {
+      "nodeId": "fGIQXldp5",
+      "name": "Form/Input Field"
+    },
+    {
+      "nodeId": "QKk7jG_Gc",
+      "name": "Elements/Window"
+    },
+    {
+      "nodeId": "USCasZ8RL",
+      "name": "Elements/Button"
+    },
+    {
+      "nodeId": "NfjnQpvPE",
+      "name": "Elements/Play Button"
+    },
+    {
+      "nodeId": "tAzjl4tN2",
+      "name": "Layout/FAQ"
+    },
+    {
+      "nodeId": "MtUkbdiYj",
+      "name": "Elements/FAQ Item"
+    },
+    {
+      "nodeId": "ItSBDLNPs",
+      "name": "Misc/Blur Gradient"
+    },
+    {
+      "nodeId": "AbVrqC2JA",
+      "name": "Assets/Social Icon"
+    },
+    {
+      "nodeId": "kSd4JvQVK",
+      "name": "Assets/Icon"
+    },
+    {
+      "nodeId": "JnljA8rn4",
+      "name": "Form/Copy"
+    }
+  ],
+  "codeComponents": [
+    {
+      "codeFileId": "k1qfXhM",
+      "path": "Pulse.tsx",
+      "name": "Pulse"
+    },
+    {
+      "codeFileId": "y4PZt5A",
+      "path": "BorderGradient.tsx",
+      "name": "BorderGradient"
+    },
+    {
+      "codeFileId": "EQT_xMN",
+      "path": "Counter.tsx",
+      "name": "Counter"
+    },
+    {
+      "codeFileId": "brLaV2M",
+      "path": "Countdown.tsx",
+      "name": "Countdown"
+    },
+    {
+      "codeFileId": "CxwQ4xA",
+      "path": "ThemeVariants.tsx",
+      "name": "ThemeVariants"
+    },
+    {
+      "codeFileId": "tPEZIAM",
+      "path": "Confetti.tsx",
+      "name": "Confetti"
+    }
+  ],
+  "codeOverrides": [
+    {
+      "codeFileId": "nRbXZo9",
+      "path": "Copyright.tsx",
+      "name": "Copyright"
+    },
+    {
+      "codeFileId": "wX7NpUv",
+      "path": "Shortcut.tsx",
+      "name": "Shortcut"
+    }
+  ],
+  "colorStyles": [
+    {
+      "path": "/Background",
+      "light": "rgb(255, 255, 255)",
+      "dark": "rgb(13, 13, 13)"
+    },
+    {
+      "path": "/Foreground",
+      "light": "rgb(255, 255, 255)",
+      "dark": "rgb(20, 20, 20)"
+    },
+    {
+      "path": "/Inset",
+      "light": "rgb(250, 250, 250)",
+      "dark": "rgb(20, 20, 20)"
+    },
+    {
+      "path": "/Gray",
+      "light": "rgb(227, 227, 227)",
+      "dark": "rgb(33, 33, 33)"
+    },
+    {
+      "path": "/Accent",
+      "light": "rgb(223, 255, 26)",
+      "dark": ""
+    },
+    {
+      "path": "/Hover",
+      "light": "rgb(203, 232, 26)",
+      "dark": "rgb(177, 204, 0)"
+    },
+    {
+      "path": "/Subdued",
+      "light": "rgb(126, 126, 126)",
+      "dark": "rgb(126, 126, 126)"
+    },
+    {
+      "path": "/Text",
+      "light": "rgb(18, 18, 18)",
+      "dark": "rgb(255, 255, 255)"
+    },
+    {
+      "path": "/Cursor",
+      "light": "rgba(13, 13, 13, 0.3)",
+      "dark": "rgba(255, 255, 255, 0.3)"
+    },
+    {
+      "path": "/Input",
+      "light": "rgb(248, 248, 248)",
+      "dark": "rgb(20, 20, 20)"
+    },
+    {
+      "path": "/Border",
+      "light": "rgb(242, 242, 242)",
+      "dark": "rgb(23, 23, 23)"
+    },
+    {
+      "path": "/Subdued",
+      "light": "rgba(23, 23, 23, 0.05)",
+      "dark": "rgba(255, 255, 255, 0.07)"
+    },
+    {
+      "path": "/Dark Only",
+      "light": "rgba(23, 23, 23, 0)",
+      "dark": "rgba(255, 255, 255, 0.07)"
+    },
+    {
+      "path": "/Frame",
+      "light": "rgb(252, 252, 252)",
+      "dark": "rgb(18, 18, 18)"
+    },
+    {
+      "path": "/Controls",
+      "light": "rgb(230, 230, 230)",
+      "dark": "rgb(52, 52, 52)"
+    },
+    {
+      "path": "/Shortcut",
+      "light": "rgb(240, 240, 240)",
+      "dark": "rgb(38, 38, 38)"
+    },
+    {
+      "path": "/Shadow",
+      "light": "rgb(217, 217, 217)",
+      "dark": "rgba(179, 179, 179, 0)"
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Heading",
+      "font": "Inter-Medium",
+      "fontSize": "40px",
+      "lineHeight": "48px",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading 2",
+      "font": "Inter-Medium",
+      "fontSize": "28px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading 3",
+      "font": "Inter-Medium",
+      "fontSize": "22px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Body md",
+      "font": "Inter",
+      "fontSize": "15px",
+      "lineHeight": "24px",
+      "letterSpacing": "0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body sm",
+      "font": "Inter",
+      "fontSize": "14px",
+      "lineHeight": "24px",
+      "letterSpacing": "0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Button label",
+      "font": "Inter-Medium",
+      "fontSize": "15px",
+      "lineHeight": "24px",
+      "letterSpacing": "0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Overline",
+      "font": "Inter-Medium",
+      "fontSize": "12px",
+      "lineHeight": "24px",
+      "letterSpacing": "0.04em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

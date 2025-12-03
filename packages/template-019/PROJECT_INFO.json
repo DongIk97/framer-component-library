@@ -1,0 +1,305 @@
+{
+  "projectId": "ab075112259cf908",
+  "projectName": "Plumbing Template (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "Wpcfo4g2g",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "KGho9T6Jc",
+      "path": "/home-2",
+      "name": "Home 2"
+    },
+    {
+      "nodeId": "yIQHUyuWl",
+      "path": "/about-us",
+      "name": "About Us"
+    },
+    {
+      "nodeId": "pAAQ__chc",
+      "path": "/contact",
+      "name": "Contact"
+    },
+    {
+      "nodeId": "kSbUSJknm",
+      "path": "/blog",
+      "name": "Blog"
+    },
+    {
+      "nodeId": "C7XJHSSr5",
+      "path": "/blog/:slug",
+      "name": "Blog Detail"
+    },
+    {
+      "nodeId": "hG_3OOOiJ",
+      "path": "/services",
+      "name": "Services"
+    },
+    {
+      "nodeId": "PqrzLPGqk",
+      "path": "/services-2",
+      "name": "Services 2"
+    },
+    {
+      "nodeId": "KGuUlmFgS",
+      "path": "/services/:slug",
+      "name": "Service Detail"
+    },
+    {
+      "nodeId": "ZH8FHMeXy",
+      "path": "/404",
+      "name": "404"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "livEdtfyH",
+      "name": "Section/Testimonials"
+    },
+    {
+      "nodeId": "wjakAlvtS",
+      "name": "Element/Testimonial"
+    },
+    {
+      "nodeId": "LkKkXj0k1",
+      "name": "Button"
+    },
+    {
+      "nodeId": "Pm_faONMg",
+      "name": "Header"
+    },
+    {
+      "nodeId": "pliUkQS0v",
+      "name": "Element/Service Card"
+    },
+    {
+      "nodeId": "YzvQKlJUg",
+      "name": "Element/Accordion"
+    },
+    {
+      "nodeId": "lhcQvSJNP",
+      "name": "Section/Accordions"
+    },
+    {
+      "nodeId": "hw3eH9A_y",
+      "name": "Element/Blog Card"
+    },
+    {
+      "nodeId": "DvehDK91v",
+      "name": "Call to Action"
+    },
+    {
+      "nodeId": "G1BxVCtb9",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "IoqylMKNz",
+      "name": "Form/Submit"
+    },
+    {
+      "nodeId": "FmKpe_Rqg",
+      "name": "Element/Service Card 2"
+    },
+    {
+      "nodeId": "En7HLe1NR",
+      "name": "Element/Team Member"
+    },
+    {
+      "nodeId": "i1Ultv1rZ",
+      "name": "Background/Grid"
+    },
+    {
+      "nodeId": "TO0YB2zcG",
+      "name": "Element/Icon Box"
+    },
+    {
+      "nodeId": "RNSKdVOwo",
+      "name": "Element/Icon Box 2"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/Site/Accent",
+      "light": "rgb(243, 224, 99)",
+      "dark": ""
+    },
+    {
+      "path": "/Site/Dark Blue",
+      "light": "rgb(24, 79, 161)",
+      "dark": ""
+    },
+    {
+      "path": "/Site/Dark Blue 2",
+      "light": "rgb(29, 101, 209)",
+      "dark": ""
+    },
+    {
+      "path": "/Site/Light Blue",
+      "light": "rgb(230, 238, 250)",
+      "dark": ""
+    },
+    {
+      "path": "/Text/Heading",
+      "light": "rgb(0, 0, 0)",
+      "dark": ""
+    },
+    {
+      "path": "/Text/Heading: Light",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Text/Body",
+      "light": "rgb(85, 85, 85)",
+      "dark": ""
+    },
+    {
+      "path": "/Text/Body: Light",
+      "light": "rgb(204, 204, 204)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Heading/Heading 1",
+      "font": "GF;Figtree-600",
+      "fontSize": "28px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading/Heading 2",
+      "font": "GF;Figtree-600",
+      "fontSize": "24px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading/Heading 3",
+      "font": "GF;Figtree-600",
+      "fontSize": "22px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading/Heading 4",
+      "font": "GF;Figtree-600",
+      "fontSize": "20px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Heading/Heading 5",
+      "font": "GF;Figtree-600",
+      "fontSize": "18px",
+      "lineHeight": "1.7em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h5"
+    },
+    {
+      "path": "/Heading/Heading 6",
+      "font": "GF;Figtree-600",
+      "fontSize": "16px",
+      "lineHeight": "1.8em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h6"
+    },
+    {
+      "path": "/Section Heading/Section: Heading 1",
+      "font": "GF;Figtree-600",
+      "fontSize": "75px",
+      "lineHeight": "1.05em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h1"
+    },
+    {
+      "path": "/Section Heading/Section: Heading 2",
+      "font": "GF;Figtree-600",
+      "fontSize": "55px",
+      "lineHeight": "1.15em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Section Heading/Section: Heading 3",
+      "font": "GF;Figtree-600",
+      "fontSize": "40px",
+      "lineHeight": "1.25em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Paragraph/Body",
+      "font": "GF;Figtree-regular",
+      "fontSize": "16px",
+      "lineHeight": "1.7em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Paragraph/Body: Smaller",
+      "font": "GF;Figtree-regular",
+      "fontSize": "14px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Paragraph/Body: Larger",
+      "font": "GF;Figtree-regular",
+      "fontSize": "18px",
+      "lineHeight": "1.7em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Paragraph/Link",
+      "font": "GF;Figtree-500",
+      "fontSize": "16px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/UI/Header",
+      "font": "GF;Figtree-500",
+      "fontSize": "16px",
+      "lineHeight": "1.9em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/UI/Button",
+      "font": "GF;Figtree-600",
+      "fontSize": "18px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

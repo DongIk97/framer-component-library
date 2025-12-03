@@ -1,0 +1,103 @@
+[
+  {
+    "path": "/Blue 30",
+    "light": "rgb(132, 185, 239)",
+    "dark": ""
+  },
+  {
+    "path": "/Blue 20",
+    "light": "rgb(156, 193, 231)",
+    "dark": ""
+  },
+  {
+    "path": "/Blue 10",
+    "light": "rgb(226, 236, 245)",
+    "dark": ""
+  },
+  {
+    "path": "/Blue 0",
+    "light": "rgb(237, 239, 240)",
+    "dark": ""
+  },
+  {
+    "path": "/Beige 40",
+    "light": "rgb(237, 223, 208)",
+    "dark": ""
+  },
+  {
+    "path": "/Beige 30",
+    "light": "rgb(244, 230, 218)",
+    "dark": ""
+  },
+  {
+    "path": "/Beige 20",
+    "light": "rgb(241, 235, 229)",
+    "dark": ""
+  },
+  {
+    "path": "/Beige 10",
+    "light": "rgb(244, 241, 238)",
+    "dark": ""
+  },
+  {
+    "path": "/Beige 0",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Neutral 30",
+    "light": "rgb(26, 22, 21)",
+    "dark": ""
+  },
+  {
+    "path": "/Neutral 20",
+    "light": "rgb(69, 63, 61)",
+    "dark": ""
+  },
+  {
+    "path": "/Neutral 10",
+    "light": "rgb(117, 113, 112)",
+    "dark": ""
+  },
+  {
+    "path": "/Stroke",
+    "light": "rgb(228, 226, 226)",
+    "dark": ""
+  },
+  {
+    "path": "/Dark Brown",
+    "light": "rgb(97, 74, 68)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent Blue",
+    "light": "rgb(21, 108, 194)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent Yellow",
+    "light": "rgb(207, 141, 19)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent Green",
+    "light": "rgb(14, 161, 88)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent Brown",
+    "light": "rgb(117, 77, 41)",
+    "dark": ""
+  },
+  {
+    "path": "/Accent Orange",
+    "light": "rgb(201, 80, 46)",
+    "dark": ""
+  },
+  {
+    "path": "/Bg White",
+    "light": "rgb(249, 248, 248)",
+    "dark": ""
+  }
+]
+

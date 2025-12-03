@@ -1,0 +1,11 @@
+{
+  "name": "@framer-library/page-generator",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "generate": "node src/index.js"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.3"
+  }
+}

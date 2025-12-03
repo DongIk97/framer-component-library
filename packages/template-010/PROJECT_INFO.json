@@ -1,0 +1,331 @@
+{
+  "projectId": "e8aefc91526caf24",
+  "projectName": "Palmer® (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "TMUEGlXDC",
+      "path": "/work",
+      "name": "Work"
+    },
+    {
+      "nodeId": "VjvTIQXE3",
+      "path": "/gallery",
+      "name": "Gallery"
+    },
+    {
+      "nodeId": "Yb_WXsK4v",
+      "path": "/contact",
+      "name": "Contact"
+    },
+    {
+      "nodeId": "DHcmosPD8",
+      "path": "/404",
+      "name": "404"
+    },
+    {
+      "nodeId": "AQdzOvSwE",
+      "path": "/work/:slug",
+      "name": "Work Detail"
+    },
+    {
+      "nodeId": "iZRHiEHic",
+      "path": "/article/:slug",
+      "name": "Article Detail"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "aDaMEpysA",
+      "name": "Banner"
+    },
+    {
+      "nodeId": "BtsatMlQF",
+      "name": "Primary Navigation Bar"
+    },
+    {
+      "nodeId": "GR5gjVBSl",
+      "name": "Circle Cursor"
+    },
+    {
+      "nodeId": "ZZoKDLYra",
+      "name": "Logo Card"
+    },
+    {
+      "nodeId": "gJm1Hubun",
+      "name": "Work Card"
+    },
+    {
+      "nodeId": "sxUe_G8Sa",
+      "name": "Article Card"
+    },
+    {
+      "nodeId": "Kyg61OlWr",
+      "name": "Animated Banner"
+    },
+    {
+      "nodeId": "k9r0KF_Ps",
+      "name": "Client Card"
+    },
+    {
+      "nodeId": "e5sg_hatD",
+      "name": "Image Loop Card"
+    },
+    {
+      "nodeId": "Wt4XK6WYf",
+      "name": "Primary Button"
+    },
+    {
+      "nodeId": "dxWu6CiVj",
+      "name": "Service Card"
+    },
+    {
+      "nodeId": "b9uZhqH5v",
+      "name": "Image Cursor"
+    },
+    {
+      "nodeId": "QdPTPGk0T",
+      "name": "Service List"
+    },
+    {
+      "nodeId": "x9JxN9scX",
+      "name": "Menu Links"
+    },
+    {
+      "nodeId": "vWCSYUCQ8",
+      "name": "Social Button"
+    },
+    {
+      "nodeId": "XiwmsdpiU",
+      "name": "Header"
+    },
+    {
+      "nodeId": "GmhUvHiSy",
+      "name": "Experience Card"
+    },
+    {
+      "nodeId": "RV9z89wz3",
+      "name": "Experience List"
+    },
+    {
+      "nodeId": "MIbiQECTD",
+      "name": "Awards List"
+    },
+    {
+      "nodeId": "PYgFOyI__",
+      "name": "Awards Card"
+    },
+    {
+      "nodeId": "O3ifPk7Jq",
+      "name": "Awards Images List"
+    },
+    {
+      "nodeId": "PSDgyKIIH",
+      "name": "Testimonial Card"
+    },
+    {
+      "nodeId": "I0Iy_7PWm",
+      "name": "Pricing Card"
+    },
+    {
+      "nodeId": "YT1hLp8Qh",
+      "name": "Point"
+    },
+    {
+      "nodeId": "MOuypzF69",
+      "name": "FAQ List"
+    },
+    {
+      "nodeId": "Bc6qx0mDi",
+      "name": "FAQ Single"
+    },
+    {
+      "nodeId": "l9HS3KS2Q",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "wPQEBj6SF",
+      "name": "Embed Card"
+    },
+    {
+      "nodeId": "MIGIY1hWj",
+      "name": "Image Card"
+    },
+    {
+      "nodeId": "PGM1Bd_Lr",
+      "name": "Ticker Header"
+    },
+    {
+      "nodeId": "hZs2GDUCT",
+      "name": "Static Navigation Bar"
+    },
+    {
+      "nodeId": "GFjsWOTJB",
+      "name": "Galley Card"
+    },
+    {
+      "nodeId": "DqNQEPPAr",
+      "name": "Contact Button"
+    },
+    {
+      "nodeId": "CLcUgIu3c",
+      "name": "Get Template Button"
+    },
+    {
+      "nodeId": "U3BhvO4Sr",
+      "name": "New Template Card"
+    }
+  ],
+  "codeComponents": [
+    {
+      "codeFileId": "cbOyBl4",
+      "path": "Text_Opacity_Letters.tsx",
+      "name": "Text_Opacity_Letters"
+    }
+  ],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/Black",
+      "light": "rgb(0, 0, 0)",
+      "dark": ""
+    },
+    {
+      "path": "/Light Grey 20%",
+      "light": "rgba(187, 187, 187, 0.2)",
+      "dark": ""
+    },
+    {
+      "path": "/Grey",
+      "light": "rgb(153, 153, 153)",
+      "dark": ""
+    },
+    {
+      "path": "/White",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Light Grey",
+      "light": "rgb(187, 187, 187)",
+      "dark": ""
+    },
+    {
+      "path": "/Blue",
+      "light": "rgb(0, 153, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark Grey",
+      "light": "rgb(34, 34, 34)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Heading 1",
+      "font": "FR;InterDisplay-SemiBold",
+      "fontSize": "208px",
+      "lineHeight": "168px",
+      "letterSpacing": "-8px",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading 2",
+      "font": "FR;InterDisplay-Medium",
+      "fontSize": "79px",
+      "lineHeight": "78.6px",
+      "letterSpacing": "-2.1px",
+      "paragraphSpacing": 0,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading 3",
+      "font": "FR;InterDisplay-Medium",
+      "fontSize": "49px",
+      "lineHeight": "50.6px",
+      "letterSpacing": "-0.8px",
+      "paragraphSpacing": 0,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading 4",
+      "font": "FR;InterDisplay-Bold",
+      "fontSize": "23px",
+      "lineHeight": "20px",
+      "letterSpacing": "-0.3px",
+      "paragraphSpacing": 0,
+      "tag": "h5"
+    },
+    {
+      "path": "/Heading 5",
+      "font": "FR;InterDisplay",
+      "fontSize": "13px",
+      "lineHeight": "13px",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "h6"
+    },
+    {
+      "path": "/Body 5",
+      "font": "FR;InterDisplay-SemiBold",
+      "fontSize": "14px",
+      "lineHeight": "17px",
+      "letterSpacing": "0.1px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/Body 4",
+      "font": "FR;InterDisplay-SemiBold",
+      "fontSize": "16px",
+      "lineHeight": "24px",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/Body 2",
+      "font": "FR;InterDisplay-Medium",
+      "fontSize": "19px",
+      "lineHeight": "25.2px",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/Body 3a",
+      "font": "FR;InterDisplay-Medium",
+      "fontSize": "17px",
+      "lineHeight": "21.2px",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/Body 3b",
+      "font": "FR;InterDisplay-Medium",
+      "fontSize": "17px",
+      "lineHeight": "21.2px",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body 1",
+      "font": "HelveticaNeue-Medium",
+      "fontSize": "22px",
+      "lineHeight": "30.6px",
+      "letterSpacing": "-0.3px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

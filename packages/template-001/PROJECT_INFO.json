@@ -1,0 +1,235 @@
+{
+  "projectId": "9483031b96a87734",
+  "projectName": "Artemis (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "HgjcxtZBK",
+      "path": "/works",
+      "name": "Works"
+    },
+    {
+      "nodeId": "gnXX0HZW8",
+      "path": "/playground",
+      "name": "Playground"
+    },
+    {
+      "nodeId": "MZ_pihJ7J",
+      "path": "/works/:slug",
+      "name": "Works Detail"
+    },
+    {
+      "nodeId": "GvB3jHHOH",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "ah06aYHLl",
+      "path": "/404",
+      "name": "404"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "o4YFxScwq",
+      "name": "Work card"
+    },
+    {
+      "nodeId": "icBMZ_p3_",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "g4hYL1tNs",
+      "name": "CTA button"
+    },
+    {
+      "nodeId": "kqvemh1rQ",
+      "name": "Header"
+    },
+    {
+      "nodeId": "tdziJhWCk",
+      "name": "Link"
+    },
+    {
+      "nodeId": "h6pWTosdp",
+      "name": "Logo"
+    },
+    {
+      "nodeId": "sy54cQbCc",
+      "name": "Ability tag"
+    },
+    {
+      "nodeId": "v3sMDxoho",
+      "name": "Contact button"
+    },
+    {
+      "nodeId": "zjPJ817Q8",
+      "name": "Hero floating image"
+    },
+    {
+      "nodeId": "NKpW4yaxJ",
+      "name": "Sneak peak content"
+    },
+    {
+      "nodeId": "AnSlkzE1a",
+      "name": "Testimonial card"
+    },
+    {
+      "nodeId": "k5SrLgDm6",
+      "name": "Load more button"
+    },
+    {
+      "nodeId": "Cg3uNLEfe",
+      "name": "Behind the canvas image"
+    },
+    {
+      "nodeId": "BbogGPak8",
+      "name": "Company list"
+    },
+    {
+      "nodeId": "CBcRuyNbx",
+      "name": "Use for free"
+    },
+    {
+      "nodeId": "H70PgF9fU",
+      "name": "Contact"
+    }
+  ],
+  "codeComponents": [
+    {
+      "codeFileId": "mFwyCR1",
+      "path": "Workshop/HighlightText.tsx",
+      "name": "HighlightText"
+    }
+  ],
+  "colorStyles": [
+    {
+      "path": "/Off-White",
+      "light": "rgb(248, 246, 243)",
+      "dark": ""
+    },
+    {
+      "path": "/Orange",
+      "light": "rgb(255, 89, 0)",
+      "dark": ""
+    },
+    {
+      "path": "/Light Grey",
+      "light": "rgb(95, 101, 102)",
+      "dark": ""
+    },
+    {
+      "path": "/Deep Blue",
+      "light": "rgb(0, 22, 102)",
+      "dark": ""
+    },
+    {
+      "path": "/Dark Charcoal",
+      "light": "rgb(42, 49, 50)",
+      "dark": ""
+    },
+    {
+      "path": "/Light Blue",
+      "light": "rgb(202, 220, 252)",
+      "dark": ""
+    },
+    {
+      "path": "/Light Grey Super",
+      "light": "rgb(235, 233, 228)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Body",
+      "font": "GF;DM Sans-regular",
+      "fontSize": "16px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "-0.1px",
+      "paragraphSpacing": 16,
+      "tag": "p"
+    },
+    {
+      "path": "/Button",
+      "font": "GF;DM Sans-500",
+      "fontSize": "16px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/Heading 2",
+      "font": "GF;Libre Baskerville-italic",
+      "fontSize": "64px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-2px",
+      "paragraphSpacing": 0,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading 1",
+      "font": "GF;Libre Baskerville-italic",
+      "fontSize": "80px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-2px",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading 3",
+      "font": "GF;Libre Baskerville-700",
+      "fontSize": "40px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 56,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading 4",
+      "font": "GF;Libre Baskerville-italic",
+      "fontSize": "28px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 34,
+      "tag": "h4"
+    },
+    {
+      "path": "/Heading 5",
+      "font": "GF;DM Sans-500",
+      "fontSize": "36px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 16,
+      "tag": "h5"
+    },
+    {
+      "path": "/Heading 6",
+      "font": "GF;DM Sans-500",
+      "fontSize": "24px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 8,
+      "tag": "h6"
+    },
+    {
+      "path": "/Small Label",
+      "font": "GF;DM Sans-700",
+      "fontSize": "13px",
+      "lineHeight": "1em",
+      "letterSpacing": "0.21em",
+      "paragraphSpacing": 0,
+      "tag": "h6"
+    },
+    {
+      "path": "/Body Large",
+      "font": "GF;DM Sans-regular",
+      "fontSize": "20px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "-0.2px",
+      "paragraphSpacing": 8,
+      "tag": "p"
+    }
+  ]
+}
+

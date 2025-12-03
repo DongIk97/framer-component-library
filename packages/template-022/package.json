@@ -1,0 +1,43 @@
+{
+  "name": "@framer-library/template-022",
+  "version": "1.0.0",
+  "description": "Framer template template-022 - Cryptix (copy)",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./styles": "./src/components/styles.css",
+    "./pages": "./dist/pages/index.mjs"
+  },
+  "files": [
+    "dist",
+    "src/components/styles.css",
+    "src/components/chunks",
+    "src/code-components",
+    "src/styles",
+    "PROJECT_INFO.json"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "unframer": "^3.2.17"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "keywords": [
+    "framer",
+    "react",
+    "components",
+    "template"
+  ],
+  "license": "MIT"
+}

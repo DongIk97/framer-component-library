@@ -1,0 +1,43 @@
+[
+  {
+    "path": "/Neutral/Neutral 01",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Neutral/Neutral 02",
+    "light": "rgb(247, 247, 245)",
+    "dark": ""
+  },
+  {
+    "path": "/Neutral/Neutral 03",
+    "light": "rgb(91, 91, 91)",
+    "dark": ""
+  },
+  {
+    "path": "/Neutral/Neutral 04",
+    "light": "rgb(10, 10, 10)",
+    "dark": ""
+  },
+  {
+    "path": "/Themes/Color 01",
+    "light": "rgb(200, 235, 45)",
+    "dark": ""
+  },
+  {
+    "path": "/Themes/Color 02",
+    "light": "rgb(255, 60, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/Neutral/Border",
+    "light": "rgba(59, 59, 59, 0.12)",
+    "dark": ""
+  },
+  {
+    "path": "/Neutral/Neutral 01 54%",
+    "light": "rgba(255, 255, 255, 0.54)",
+    "dark": ""
+  }
+]
+

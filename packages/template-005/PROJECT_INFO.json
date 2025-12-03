@@ -1,0 +1,267 @@
+{
+  "projectId": "59610d643c1dd048",
+  "projectName": "YUYA (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "jZpTFy0ds",
+      "path": "/works",
+      "name": "Works"
+    },
+    {
+      "nodeId": "omyKQRvRB",
+      "path": "/works/:slug",
+      "name": "Works Detail"
+    },
+    {
+      "nodeId": "BUkPVXyp3",
+      "path": "/contact",
+      "name": "Contact"
+    },
+    {
+      "nodeId": "lQNw_N_UC",
+      "path": "/about",
+      "name": "About"
+    },
+    {
+      "nodeId": "zUgaTtb6d",
+      "path": "/404",
+      "name": "404"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "iP4LR9lMK",
+      "name": "Work"
+    },
+    {
+      "nodeId": "TAwhfLYAI",
+      "name": "Button - White BG"
+    },
+    {
+      "nodeId": "KsAZ0KnKd",
+      "name": "Button - Black BG"
+    },
+    {
+      "nodeId": "jsUV7E_LN",
+      "name": "Custom Cursor"
+    },
+    {
+      "nodeId": "qmVj6DklE",
+      "name": "Button - Form"
+    },
+    {
+      "nodeId": "dUuo7K1ic",
+      "name": "Copy email"
+    },
+    {
+      "nodeId": "sATi3SnVj",
+      "name": "Services"
+    },
+    {
+      "nodeId": "SKxaVD4px",
+      "name": "FAQ"
+    },
+    {
+      "nodeId": "VQTLOg4nE",
+      "name": "FAQ Accordion"
+    },
+    {
+      "nodeId": "tHJPDidql",
+      "name": "Menu Button"
+    },
+    {
+      "nodeId": "VY9qRujfw",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "x8X7x6HpE",
+      "name": "Navigation"
+    },
+    {
+      "nodeId": "gvfVeute5",
+      "name": "Menu"
+    },
+    {
+      "nodeId": "IEKQTOVXq",
+      "name": "Button - Load More"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/White",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Black",
+      "light": "rgb(0, 0, 0)",
+      "dark": ""
+    },
+    {
+      "path": "/90",
+      "light": "rgb(51, 51, 51)",
+      "dark": ""
+    },
+    {
+      "path": "/60",
+      "light": "rgb(179, 179, 179)",
+      "dark": ""
+    },
+    {
+      "path": "/10",
+      "light": "rgb(245, 245, 245)",
+      "dark": ""
+    },
+    {
+      "path": "/Error",
+      "light": "rgb(237, 67, 55)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Heading 1",
+      "font": "Inter-SemiBold",
+      "fontSize": "174px",
+      "lineHeight": "1em",
+      "letterSpacing": "-0.09em",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading 2",
+      "font": "Inter-SemiBold",
+      "fontSize": "110px",
+      "lineHeight": "0.9em",
+      "letterSpacing": "-0.06em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading 3",
+      "font": "Inter-BoldItalic",
+      "fontSize": "90px",
+      "lineHeight": "1em",
+      "letterSpacing": "-0.08em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading 4",
+      "font": "Inter-Medium",
+      "fontSize": "48px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.05em",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Heading 5",
+      "font": "Inter-Medium",
+      "fontSize": "30px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.03em",
+      "paragraphSpacing": 40,
+      "tag": "h5"
+    },
+    {
+      "path": "/Heading 6",
+      "font": "Inter-Medium",
+      "fontSize": "18px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h6"
+    },
+    {
+      "path": "/Button Normal",
+      "font": "Inter-Medium",
+      "fontSize": "20px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body Extra Large",
+      "font": "Inter-Medium",
+      "fontSize": "50px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.06em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body Large",
+      "font": "Inter-Medium",
+      "fontSize": "40px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.06em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body Medium",
+      "font": "Inter-Medium",
+      "fontSize": "20px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body Small",
+      "font": "Inter",
+      "fontSize": "16px",
+      "lineHeight": "1.6em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 0,
+      "tag": "p"
+    },
+    {
+      "path": "/Button Small",
+      "font": "Inter-Medium",
+      "fontSize": "16px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Button Large",
+      "font": "Inter-Medium",
+      "fontSize": "26px",
+      "lineHeight": "1.3em",
+      "letterSpacing": "-0.06em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Menu",
+      "font": "Inter-Medium",
+      "fontSize": "18px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.06em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Quote",
+      "font": "Inter-Medium",
+      "fontSize": "50px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.07em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

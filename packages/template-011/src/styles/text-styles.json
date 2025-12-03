@@ -1,0 +1,66 @@
+[
+  {
+    "path": "/Heading 1",
+    "font": "FS;Satoshi-regular",
+    "fontSize": "92px",
+    "lineHeight": "1em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Heading 2",
+    "font": "FS;Satoshi-regular",
+    "fontSize": "92px",
+    "lineHeight": "1em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading 3",
+    "font": "FS;Satoshi-medium",
+    "fontSize": "36px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.01em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Heading 4",
+    "font": "GF;Plus Jakarta Sans-600",
+    "fontSize": "24px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Body 15",
+    "font": "Inter",
+    "fontSize": "15px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body 18",
+    "font": "FR;InterDisplay",
+    "fontSize": "18px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body large",
+    "font": "FR;InterDisplay",
+    "fontSize": "24px",
+    "lineHeight": "140%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  }
+]
+

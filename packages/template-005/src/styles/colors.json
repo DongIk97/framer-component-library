@@ -1,0 +1,33 @@
+[
+  {
+    "path": "/White",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Black",
+    "light": "rgb(0, 0, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/90",
+    "light": "rgb(51, 51, 51)",
+    "dark": ""
+  },
+  {
+    "path": "/60",
+    "light": "rgb(179, 179, 179)",
+    "dark": ""
+  },
+  {
+    "path": "/10",
+    "light": "rgb(245, 245, 245)",
+    "dark": ""
+  },
+  {
+    "path": "/Error",
+    "light": "rgb(237, 67, 55)",
+    "dark": ""
+  }
+]
+

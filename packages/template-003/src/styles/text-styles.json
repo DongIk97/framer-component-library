@@ -1,0 +1,201 @@
+[
+  {
+    "path": "/Headings/Heading 1",
+    "font": "FS;Manrope-bold",
+    "fontSize": "65px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.05em",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Headings (Article Page)/Heading 1 (Article Page)",
+    "font": "FS;Manrope-bold",
+    "fontSize": "35px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "-0.05em",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Headings/Heading 2",
+    "font": "FS;Manrope-bold",
+    "fontSize": "30px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.04em",
+    "paragraphSpacing": 40,
+    "tag": "h2"
+  },
+  {
+    "path": "/Headings (Article Page)/Heading 2 (Article Page)",
+    "font": "FS;Manrope-bold",
+    "fontSize": "30px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "-0.04em",
+    "paragraphSpacing": 40,
+    "tag": "h2"
+  },
+  {
+    "path": "/Headings/Heading 3",
+    "font": "FS;Manrope-bold",
+    "fontSize": "48px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Headings (Article Page)/Heading 3 (Article Page)",
+    "font": "FS;Manrope-semibold",
+    "fontSize": "25px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Headings/Heading 4",
+    "font": "FS;Manrope-bold",
+    "fontSize": "20px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Headings/Heading 4b",
+    "font": "FS;Manrope-bold",
+    "fontSize": "35px",
+    "lineHeight": "140%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Headings (Article Page)/Heading 4 (Article Page)",
+    "font": "FS;Manrope-bold",
+    "fontSize": "22px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Headings/Heading 5",
+    "font": "GF;Manrope-700",
+    "fontSize": "17px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h5"
+  },
+  {
+    "path": "/Headings/Heading 5b",
+    "font": "FS;Manrope-bold",
+    "fontSize": "18px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h5"
+  },
+  {
+    "path": "/Headings (Article Page)/Heading 5 (Article Page)",
+    "font": "GF;Manrope-700",
+    "fontSize": "19px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h5"
+  },
+  {
+    "path": "/Headings/Heading 6",
+    "font": "FS;Manrope-semibold",
+    "fontSize": "16px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h6"
+  },
+  {
+    "path": "/Headings (Article Page)/Heading 6 (Article Page)",
+    "font": "FS;Manrope-semibold",
+    "fontSize": "17px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 40,
+    "tag": "h6"
+  },
+  {
+    "path": "/Text/Body 1 - Black Default (L)",
+    "font": "FS;Manrope-medium",
+    "fontSize": "18px",
+    "lineHeight": "1.8em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Text/Body 3 - White (M)",
+    "font": "FS;Manrope-semibold",
+    "fontSize": "16px",
+    "lineHeight": "1.5em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Text/Body 4 - White Bold (M)",
+    "font": "FS;Manrope-bold",
+    "fontSize": "16px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Text/Body 6 - White Bold (S)",
+    "font": "FS;Manrope-bold",
+    "fontSize": "14px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Text/Body 2 - Black (M)",
+    "font": "FS;Manrope-medium",
+    "fontSize": "16px",
+    "lineHeight": "1.7em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Text/Body 8 - Black Bold (XS)",
+    "font": "FS;Manrope-bold",
+    "fontSize": "11px",
+    "lineHeight": "145%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Text/Body 7 - White Medium Bold (S)",
+    "font": "FS;Manrope-medium",
+    "fontSize": "14px",
+    "lineHeight": "145%",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Text/Body 5 - Black Medium Bold (M)",
+    "font": "FS;Manrope-medium",
+    "fontSize": "16px",
+    "lineHeight": "1.9em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 10,
+    "tag": "p"
+  }
+]
+

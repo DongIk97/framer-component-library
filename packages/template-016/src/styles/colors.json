@@ -1,0 +1,48 @@
+[
+  {
+    "path": "/white | 100",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/bg",
+    "light": "rgb(4, 7, 13)",
+    "dark": ""
+  },
+  {
+    "path": "/text",
+    "light": "rgb(213, 219, 230)",
+    "dark": ""
+  },
+  {
+    "path": "/border",
+    "light": "rgba(216, 231, 242, 0.07)",
+    "dark": ""
+  },
+  {
+    "path": "/UI | 1",
+    "light": "rgb(16, 19, 28)",
+    "dark": ""
+  },
+  {
+    "path": "/UI | 2",
+    "light": "rgba(8, 9, 10, 0.75)",
+    "dark": ""
+  },
+  {
+    "path": "/light blue",
+    "light": "rgba(184, 199, 217, 0.5)",
+    "dark": ""
+  },
+  {
+    "path": "/blue",
+    "light": "rgb(166, 218, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/text | 70",
+    "light": "rgba(213, 219, 230, 0.7)",
+    "dark": ""
+  }
+]
+

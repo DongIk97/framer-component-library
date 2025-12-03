@@ -1,0 +1,13 @@
+{
+  "fonts": [
+    {
+      "name": "Figtree",
+      "weights": ["500", "variable-regular"]
+    },
+    {
+      "name": "Geist Mono",
+      "weights": ["500"]
+    }
+  ]
+}
+

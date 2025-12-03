@@ -1,0 +1,279 @@
+{
+  "projectId": "c1f7fc129c54da57",
+  "projectName": "Greenleaf (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "dAjziWW8Y",
+      "path": "/blog",
+      "name": "Blog"
+    },
+    {
+      "nodeId": "u7UMxlVvC",
+      "path": "/about",
+      "name": "About"
+    },
+    {
+      "nodeId": "u9kGI0ty0",
+      "path": "/contact",
+      "name": "Contact"
+    },
+    {
+      "nodeId": "bgZOn28lO",
+      "path": "/blog/:slug",
+      "name": "Blog Detail"
+    },
+    {
+      "nodeId": "cDRsC1hkJ",
+      "path": "/services/:slug",
+      "name": "Service Detail"
+    },
+    {
+      "nodeId": "aRvnQKNaM",
+      "path": "/policies/:slug",
+      "name": "Policy Detail"
+    },
+    {
+      "nodeId": "z7NW4GwuX",
+      "path": "/404",
+      "name": "404"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "bhxHdeq3l",
+      "name": "Button"
+    },
+    {
+      "nodeId": "Eci5krZq9",
+      "name": "Label"
+    },
+    {
+      "nodeId": "BgmX3_jX8",
+      "name": "Service Card"
+    },
+    {
+      "nodeId": "TWVDdMC7H",
+      "name": "Testimonial Card"
+    },
+    {
+      "nodeId": "k6UlNHcoD",
+      "name": "Icon"
+    },
+    {
+      "nodeId": "AVhlstUlA",
+      "name": "Star Rating"
+    },
+    {
+      "nodeId": "fYy5edTqi",
+      "name": "Category"
+    },
+    {
+      "nodeId": "QwrPkaSm8",
+      "name": "Accordion"
+    },
+    {
+      "nodeId": "LnzqzsRiF",
+      "name": "Accordion Row"
+    },
+    {
+      "nodeId": "rnhdYiElU",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "AULzub1em",
+      "name": "Logo"
+    },
+    {
+      "nodeId": "RfSUIskuo",
+      "name": "Nav Link"
+    },
+    {
+      "nodeId": "hzmV9IiT6",
+      "name": "Icon Button"
+    },
+    {
+      "nodeId": "pn2OdbJ8E",
+      "name": "Blog Card"
+    },
+    {
+      "nodeId": "rIWrlpSAb",
+      "name": "CTA"
+    },
+    {
+      "nodeId": "pqBuUlBjS",
+      "name": "Navbar"
+    },
+    {
+      "nodeId": "ndKvhEYDF",
+      "name": "Hamburger"
+    },
+    {
+      "nodeId": "LCR5mxarC",
+      "name": "Arrow Link"
+    },
+    {
+      "nodeId": "ukhvIrvrE",
+      "name": "Team Card"
+    },
+    {
+      "nodeId": "jer_wYWK8",
+      "name": "Values Card"
+    },
+    {
+      "nodeId": "sjtGCAVFW",
+      "name": "Logo Ticker"
+    },
+    {
+      "nodeId": "PNAqqZqEC",
+      "name": "Avatar"
+    },
+    {
+      "nodeId": "xre94CYnP",
+      "name": "Figure Counter"
+    },
+    {
+      "nodeId": "cOQg4USos",
+      "name": "Button (Form)"
+    },
+    {
+      "nodeId": "waui51uFN",
+      "name": "Avatar Stack"
+    },
+    {
+      "nodeId": "M502D5lYf",
+      "name": "Boost team"
+    },
+    {
+      "nodeId": "JH8tB4nDu",
+      "name": "Search Link"
+    },
+    {
+      "nodeId": "XhMoTPoIM",
+      "name": "Pulse"
+    },
+    {
+      "nodeId": "vWfIOJLgm",
+      "name": "Remix Button"
+    },
+    {
+      "nodeId": "NfBcQ_hlF",
+      "name": "Load More"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/Text/Primary",
+      "light": "rgb(19, 38, 27)",
+      "dark": ""
+    },
+    {
+      "path": "/Text/Secondary",
+      "light": "rgb(94, 107, 100)",
+      "dark": ""
+    },
+    {
+      "path": "/Text/Tertiary",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Background/Primary",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Background/Secondary (Cards)",
+      "light": "rgb(243, 246, 245)",
+      "dark": ""
+    },
+    {
+      "path": "/Background/Tertiary (Footer)",
+      "light": "rgb(19, 38, 27)",
+      "dark": ""
+    },
+    {
+      "path": "/Other/Border",
+      "light": "rgb(150, 150, 150)",
+      "dark": ""
+    },
+    {
+      "path": "/Other/Button Hover",
+      "light": "rgb(168, 86, 19)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Headings/Heading 1",
+      "font": "FS;Poppins-regular",
+      "fontSize": "80px",
+      "lineHeight": "1em",
+      "letterSpacing": "-0.05em",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Headings/Heading 2",
+      "font": "FS;Poppins-regular",
+      "fontSize": "48px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Headings/Heading 3",
+      "font": "FS;Poppins-regular",
+      "fontSize": "32px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Headings/Heading 4",
+      "font": "FS;Poppins-regular",
+      "fontSize": "24px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Body/Body",
+      "font": "FS;Poppins-regular",
+      "fontSize": "16px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body/Body Large",
+      "font": "FS;Poppins-regular",
+      "fontSize": "18px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body/Body Small",
+      "font": "FS;Poppins-regular",
+      "fontSize": "14px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

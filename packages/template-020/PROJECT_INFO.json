@@ -1,0 +1,183 @@
+{
+  "projectId": "d571fc79dc6a097d",
+  "projectName": "Pearl FREE Portfolio Template (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "GTaEJ7SyH",
+      "path": "/work",
+      "name": "Work"
+    },
+    {
+      "nodeId": "Yg0gGoq22",
+      "path": "/work/:slug",
+      "name": "Work Detail"
+    },
+    {
+      "nodeId": "dd4xkfVUE",
+      "path": "/about",
+      "name": "About"
+    },
+    {
+      "nodeId": "D_d61zKef",
+      "path": "/contact",
+      "name": "Contact"
+    },
+    {
+      "nodeId": "SKoIqgPVo",
+      "path": "/404",
+      "name": "404"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "ci8xZDJwG",
+      "name": "Accordion Item"
+    },
+    {
+      "nodeId": "CT9T4r19Y",
+      "name": "Button"
+    },
+    {
+      "nodeId": "Jg5ItQVAC",
+      "name": "Icon Arrow"
+    },
+    {
+      "nodeId": "i0wxsWiQf",
+      "name": "Link Item"
+    },
+    {
+      "nodeId": "uZI6j5QZr",
+      "name": "Button Icon"
+    },
+    {
+      "nodeId": "Vu9tdvNrv",
+      "name": "List - Services"
+    },
+    {
+      "nodeId": "W_MR005QJ",
+      "name": "Icon Arrow Down"
+    },
+    {
+      "nodeId": "RMTIifO8H",
+      "name": "Navigation"
+    },
+    {
+      "nodeId": "ToaAzWd8O",
+      "name": "Text Link"
+    },
+    {
+      "nodeId": "Q_IxGDt_w",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "DSvTaPviJ",
+      "name": "Icon Menu"
+    },
+    {
+      "nodeId": "GMaomOE3U",
+      "name": "Case Thumbnail"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/ Black",
+      "light": "rgb(0, 0, 0)",
+      "dark": ""
+    },
+    {
+      "path": "/ White",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/ 70",
+      "light": "rgb(102, 102, 102)",
+      "dark": ""
+    },
+    {
+      "path": "/ 50",
+      "light": "rgb(150, 150, 150)",
+      "dark": ""
+    },
+    {
+      "path": "/ 30",
+      "light": "rgb(204, 204, 204)",
+      "dark": ""
+    },
+    {
+      "path": "/ 20",
+      "light": "rgb(227, 227, 227)",
+      "dark": ""
+    },
+    {
+      "path": "/ 5",
+      "light": "rgb(240, 240, 240)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Display",
+      "font": "GF;Manrope-500",
+      "fontSize": "64px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading L",
+      "font": "GF;Manrope-500",
+      "fontSize": "40px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading M",
+      "font": "GF;Manrope-500",
+      "fontSize": "32px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading S",
+      "font": "GF;Manrope-500",
+      "fontSize": "24px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading XS",
+      "font": "GF;Manrope-500",
+      "fontSize": "18px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Body Default",
+      "font": "GF;Manrope-500",
+      "fontSize": "16px",
+      "lineHeight": "1.4em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

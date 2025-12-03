@@ -1,0 +1,111 @@
+[
+  {
+    "path": "/Heading 1",
+    "font": "Inter-Medium",
+    "fontSize": "72px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Heading 2",
+    "font": "Inter-Medium",
+    "fontSize": "44px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading 3",
+    "font": "Inter-Medium",
+    "fontSize": "28px",
+    "lineHeight": "120%",
+    "letterSpacing": "-0.01em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Heading 3b",
+    "font": "GF;Inter-regular",
+    "fontSize": "32px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Heading 4",
+    "font": "Inter-Bold",
+    "fontSize": "22px",
+    "lineHeight": "1.4em",
+    "letterSpacing": "-0.04em",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/p2 | regular",
+    "font": "Inter",
+    "fontSize": "14px",
+    "lineHeight": "30px",
+    "letterSpacing": "-0.01em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/p4",
+    "font": "Inter-Medium",
+    "fontSize": "20px",
+    "lineHeight": "120%",
+    "letterSpacing": "-0.01em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/p1 | semibold",
+    "font": "GF;Inter-600",
+    "fontSize": "16px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.01em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/p3",
+    "font": "Inter",
+    "fontSize": "12px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/p2 | medium",
+    "font": "Inter-Medium",
+    "fontSize": "14px",
+    "lineHeight": "22px",
+    "letterSpacing": "-0.01em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/p1",
+    "font": "GF;Inter-regular",
+    "fontSize": "16px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/p1 | blog",
+    "font": "GF;Inter-regular",
+    "fontSize": "16px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "-0.02em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  }
+]
+

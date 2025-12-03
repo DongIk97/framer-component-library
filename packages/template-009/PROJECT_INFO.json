@@ -1,0 +1,324 @@
+{
+  "projectId": "1f2a6247f8a1727d",
+  "projectName": "Groomify (copy)",
+  "exportDate": "2025-01-27",
+  "pages": [
+    {
+      "nodeId": "augiA20Il",
+      "path": "/",
+      "name": "Home"
+    },
+    {
+      "nodeId": "N2PgWIK3X",
+      "path": "/404",
+      "name": "404"
+    },
+    {
+      "nodeId": "c61g6iArt",
+      "path": "/privacy-policy",
+      "name": "Privacy Policy"
+    },
+    {
+      "nodeId": "b9_IHTouu",
+      "path": "/salon-policies",
+      "name": "Salon Policies"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "GJFzrDy8o",
+      "name": "Navigation"
+    },
+    {
+      "nodeId": "xIOdQYWyc",
+      "name": "Logo"
+    },
+    {
+      "nodeId": "jbhtpYyQB",
+      "name": "Menu Icon"
+    },
+    {
+      "nodeId": "DqWLhG2Od",
+      "name": "Pet Avatars"
+    },
+    {
+      "nodeId": "RUjYCA8Jt",
+      "name": "Button"
+    },
+    {
+      "nodeId": "AozPSE_GI",
+      "name": "Metrics"
+    },
+    {
+      "nodeId": "g8VhiG2EA",
+      "name": "Section Badge"
+    },
+    {
+      "nodeId": "lZxWJxmEK",
+      "name": "A'la Carte Services Card"
+    },
+    {
+      "nodeId": "C7exoR3do",
+      "name": "Icon Wrapper"
+    },
+    {
+      "nodeId": "pO1_jm3xH",
+      "name": "Icons"
+    },
+    {
+      "nodeId": "fM1qSogBv",
+      "name": "Testimonial Card"
+    },
+    {
+      "nodeId": "NTebJj2js",
+      "name": "Footer"
+    },
+    {
+      "nodeId": "aVHhZxeDb",
+      "name": "Link Wrap"
+    },
+    {
+      "nodeId": "zgx2_bHj0",
+      "name": "Portrait"
+    },
+    {
+      "nodeId": "M1cAs7dS1",
+      "name": "Icon Button"
+    },
+    {
+      "nodeId": "tGTfRMwC3",
+      "name": "Accordion Item"
+    },
+    {
+      "nodeId": "EBVwT8CuK",
+      "name": "Tabs"
+    },
+    {
+      "nodeId": "lkQPXhFxO",
+      "name": "Tab Links"
+    },
+    {
+      "nodeId": "Pc3wzRMRm",
+      "name": "Tab Content"
+    },
+    {
+      "nodeId": "qVshLqVUd",
+      "name": "Price Badge"
+    },
+    {
+      "nodeId": "P0afs6uVl",
+      "name": "Feature"
+    },
+    {
+      "nodeId": "V29J7EZfb",
+      "name": "Features"
+    },
+    {
+      "nodeId": "j_qmdiS1y",
+      "name": "Contact Card"
+    },
+    {
+      "nodeId": "k_ZXPr8Jy",
+      "name": "Legal Text"
+    },
+    {
+      "nodeId": "el1OP9wN6",
+      "name": "Background"
+    },
+    {
+      "nodeId": "JLrKb5zDQ",
+      "name": "Accordion Wrapper"
+    }
+  ],
+  "codeComponents": [],
+  "codeOverrides": [],
+  "colorStyles": [
+    {
+      "path": "/Text Primary",
+      "light": "rgb(38, 38, 38)",
+      "dark": ""
+    },
+    {
+      "path": "/Green",
+      "light": "rgb(88, 101, 90)",
+      "dark": ""
+    },
+    {
+      "path": "/Text Secondary",
+      "light": "rgb(87, 87, 87)",
+      "dark": ""
+    },
+    {
+      "path": "/White",
+      "light": "rgb(255, 255, 255)",
+      "dark": ""
+    },
+    {
+      "path": "/Green (opacity 15%)",
+      "light": "rgba(89, 94, 102, 0.15)",
+      "dark": ""
+    },
+    {
+      "path": "/Off-White",
+      "light": "rgb(250, 250, 250)",
+      "dark": ""
+    },
+    {
+      "path": "/White (opacity 65%)",
+      "light": "rgba(255, 255, 255, 0.65)",
+      "dark": ""
+    },
+    {
+      "path": "/Gray (opacity 4%)",
+      "light": "rgba(87, 87, 87, 0.04)",
+      "dark": ""
+    }
+  ],
+  "textStyles": [
+    {
+      "path": "/Heading 1",
+      "font": "FS;Satoshi-variable",
+      "fontSize": "88px",
+      "lineHeight": "1.1em",
+      "letterSpacing": "-0.05em",
+      "paragraphSpacing": 0,
+      "tag": "h1"
+    },
+    {
+      "path": "/Heading 2",
+      "font": "FS;Satoshi-variable",
+      "fontSize": "64px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 40,
+      "tag": "h2"
+    },
+    {
+      "path": "/Heading 3",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "32px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h3"
+    },
+    {
+      "path": "/Heading 4",
+      "font": "FS;Satoshi-variable",
+      "fontSize": "24px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h4"
+    },
+    {
+      "path": "/Heading 5",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "24px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 40,
+      "tag": "h5"
+    },
+    {
+      "path": "/Heading 6",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "18px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 40,
+      "tag": "h6"
+    },
+    {
+      "path": "/Big Number",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "48px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.04em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Badge Text",
+      "font": "FS;Satoshi-regular",
+      "fontSize": "14px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "0px",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/404 Number",
+      "font": "FS;Satoshi-bold",
+      "fontSize": "160px",
+      "lineHeight": "1em",
+      "letterSpacing": "-0.06em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Menu Item Mobile",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "24px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Button Small Text",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "14px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Button Primary Text",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "18px",
+      "lineHeight": "1.2em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body XS",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "14px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Menu Item",
+      "font": "FS;Satoshi-medium",
+      "fontSize": "16px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.02em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body S",
+      "font": "FS;Satoshi-regular",
+      "fontSize": "16px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    },
+    {
+      "path": "/Body M",
+      "font": "FS;Satoshi-regular",
+      "fontSize": "18px",
+      "lineHeight": "1.5em",
+      "letterSpacing": "-0.01em",
+      "paragraphSpacing": 20,
+      "tag": "p"
+    }
+  ]
+}
+

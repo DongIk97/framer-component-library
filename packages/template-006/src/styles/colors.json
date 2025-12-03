@@ -1,0 +1,28 @@
+[
+  {
+    "path": "/Site/Accent",
+    "light": "rgb(33, 133, 68)",
+    "dark": ""
+  },
+  {
+    "path": "/Texts/Heading",
+    "light": "rgb(0, 0, 0)",
+    "dark": ""
+  },
+  {
+    "path": "/Texts/Heading: Light",
+    "light": "rgb(255, 255, 255)",
+    "dark": ""
+  },
+  {
+    "path": "/Texts/Body",
+    "light": "rgb(85, 85, 85)",
+    "dark": ""
+  },
+  {
+    "path": "/Texts/Body: Light",
+    "light": "rgb(221, 221, 221)",
+    "dark": ""
+  }
+]
+

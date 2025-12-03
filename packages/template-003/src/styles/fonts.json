@@ -1,0 +1,9 @@
+{
+  "fonts": [
+    {
+      "name": "Manrope",
+      "weights": ["medium", "semibold", "bold", "700"]
+    }
+  ]
+}
+

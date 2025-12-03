@@ -1,0 +1,9 @@
+{
+  "fonts": [
+    {
+      "name": "Satoshi",
+      "weights": ["regular", "medium", "bold", "variable"]
+    }
+  ]
+}
+

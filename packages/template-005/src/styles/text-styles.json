@@ -1,0 +1,138 @@
+[
+  {
+    "path": "/Heading 1",
+    "font": "Inter-SemiBold",
+    "fontSize": "174px",
+    "lineHeight": "1em",
+    "letterSpacing": "-0.09em",
+    "paragraphSpacing": 0,
+    "tag": "h1"
+  },
+  {
+    "path": "/Heading 2",
+    "font": "Inter-SemiBold",
+    "fontSize": "110px",
+    "lineHeight": "0.9em",
+    "letterSpacing": "-0.06em",
+    "paragraphSpacing": 40,
+    "tag": "h2"
+  },
+  {
+    "path": "/Heading 3",
+    "font": "Inter-BoldItalic",
+    "fontSize": "90px",
+    "lineHeight": "1em",
+    "letterSpacing": "-0.08em",
+    "paragraphSpacing": 40,
+    "tag": "h3"
+  },
+  {
+    "path": "/Heading 4",
+    "font": "Inter-Medium",
+    "fontSize": "48px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.05em",
+    "paragraphSpacing": 40,
+    "tag": "h4"
+  },
+  {
+    "path": "/Heading 5",
+    "font": "Inter-Medium",
+    "fontSize": "30px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.03em",
+    "paragraphSpacing": 40,
+    "tag": "h5"
+  },
+  {
+    "path": "/Heading 6",
+    "font": "Inter-Medium",
+    "fontSize": "18px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 40,
+    "tag": "h6"
+  },
+  {
+    "path": "/Button Normal",
+    "font": "Inter-Medium",
+    "fontSize": "20px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body Extra Large",
+    "font": "Inter-Medium",
+    "fontSize": "50px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.06em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body Large",
+    "font": "Inter-Medium",
+    "fontSize": "40px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.06em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body Medium",
+    "font": "Inter-Medium",
+    "fontSize": "20px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.04em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Body Small",
+    "font": "Inter",
+    "fontSize": "16px",
+    "lineHeight": "1.6em",
+    "letterSpacing": "0px",
+    "paragraphSpacing": 0,
+    "tag": "p"
+  },
+  {
+    "path": "/Button Small",
+    "font": "Inter-Medium",
+    "fontSize": "16px",
+    "lineHeight": "1.2em",
+    "letterSpacing": "-0.04em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Button Large",
+    "font": "Inter-Medium",
+    "fontSize": "26px",
+    "lineHeight": "1.3em",
+    "letterSpacing": "-0.06em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Menu",
+    "font": "Inter-Medium",
+    "fontSize": "18px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.06em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  },
+  {
+    "path": "/Quote",
+    "font": "Inter-Medium",
+    "fontSize": "50px",
+    "lineHeight": "1.1em",
+    "letterSpacing": "-0.07em",
+    "paragraphSpacing": 20,
+    "tag": "p"
+  }
+]
+

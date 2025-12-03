@@ -1,0 +1,13 @@
+{
+  "fonts": [
+    {
+      "name": "DM Sans",
+      "weights": ["regular", "500", "700"]
+    },
+    {
+      "name": "Libre Baskerville",
+      "weights": ["italic", "700"]
+    }
+  ]
+}
+

@@ -1,0 +1,9 @@
+{
+  "fonts": [
+    {
+      "name": "Inter",
+      "weights": ["regular", "Medium", "SemiBold", "Bold"]
+    }
+  ]
+}
+
